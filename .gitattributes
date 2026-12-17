@@ -14,3 +14,5 @@
 # from the language statistics. This repository IS its examples, so opt back in.
 benchmarks/** -linguist-documentation
 benchmarks/** -linguist-vendored
+*.py linguist-detectable=true
+benchmarks/**.py linguist-language=Python
