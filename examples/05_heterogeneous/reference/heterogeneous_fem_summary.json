@@ -1,0 +1,13 @@
+{
+  "nodes": 118346,
+  "triangles": 235458,
+  "matrix_elements": 214591,
+  "inclusion_elements": 20867,
+  "matrix_young": 210000.0,
+  "inclusion_young": 262500.0,
+  "modulus_ratio": 1.25,
+  "top_vertical_reaction": 213.99672786272788,
+  "elapsed_time_s": 19.17995572300015,
+  "reference_npz": "reference/heterogeneous_fem_reference.npz",
+  "mesh_file": "reference/heterogeneous_fem_mesh.msh"
+}

@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Performance of the five trial spaces for the quarter plate with a circular hole.}
+  \label{tab:quarter_hole_five_models}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{lrrrrrrrrrrr}
+    \toprule
+    Trial space & $e_{u_1}$ & $e_{u_2}$ & $e_{\varepsilon_{11}}$ & $e_{\varepsilon_{22}}$ & $e_{\varepsilon_{12}}$ & $e_{\sigma_{11}}$ & $e_{\sigma_{22}}$ & $e_{\sigma_{12}}$ & Time (s) & Params & Memory (MB) \\
+    \midrule
+    MLP & 1.751e-04 & 5.972e-05 & 2.057e-03 & 5.785e-04 & 6.420e-03 & 8.075e-03 & 5.882e-04 & 6.420e-03 & 256.0 & 7,487 & 51.5 \\
+    Chebyshev KAN & 4.817e-05 & 1.634e-05 & 1.076e-03 & 3.398e-04 & 2.756e-03 & 4.279e-03 & 3.514e-04 & 2.756e-03 & 566.7 & 7,488 & 108.7 \\
+    Legendre KAN & 5.702e-05 & 1.934e-05 & 1.195e-03 & 3.305e-04 & 3.013e-03 & 4.610e-03 & 3.285e-04 & 3.013e-03 & 594.9 & 7,488 & 86.6 \\
+    Gaussian RBF-KAN & 1.433e-04 & 3.336e-05 & 1.635e-03 & 4.795e-04 & 4.263e-03 & 6.374e-03 & 4.846e-04 & 4.263e-03 & 485.7 & 7,488 & 150.7 \\
+    B-spline KAN & 2.683e-04 & 7.120e-05 & 6.544e-03 & 1.640e-03 & 1.255e-02 & 2.574e-02 & 1.660e-03 & 1.255e-02 & 1232.2 & 7,488 & 210.2 \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}

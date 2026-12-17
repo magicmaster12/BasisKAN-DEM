@@ -1,0 +1,100 @@
+\begin{table*}[htbp]
+  \centering
+  \caption{Relative $L_2$ errors of the five trial spaces for the quarter
+  plate with a circular hole. Bold values denote the lowest error in each
+  column.}
+  \label{tab:quarter_hole_five_models}
+  \small
+
+  \textbf{(a) Displacement and strain errors}
+
+  \vspace{2pt}
+
+  \setlength{\tabcolsep}{2pt}
+  \begin{tabular}{@{}lrrrrr@{}}
+    \toprule
+    Trial space
+    & $e_{u_1}$
+    & $e_{u_2}$
+    & $e_{\varepsilon_{11}}$
+    & $e_{\varepsilon_{22}}$
+    & $e_{\varepsilon_{12}}$ \\
+    \midrule
+    MLP
+    & 1.751e-04
+    & 5.972e-05
+    & 2.057e-03
+    & 5.785e-04
+    & 6.420e-03 \\
+
+    Chebyshev KAN
+    & \textbf{4.817e-05}
+    & \textbf{1.634e-05}
+    & \textbf{1.076e-03}
+    & 3.398e-04
+    & \textbf{2.756e-03} \\
+
+    Legendre KAN
+    & 5.702e-05
+    & 1.934e-05
+    & 1.195e-03
+    & \textbf{3.305e-04}
+    & 3.013e-03 \\
+
+    Gaussian RBF-KAN
+    & 1.433e-04
+    & 3.336e-05
+    & 1.635e-03
+    & 4.795e-04
+    & 4.263e-03 \\
+
+    B-spline KAN
+    & 2.683e-04
+    & 7.120e-05
+    & 6.544e-03
+    & 1.640e-03
+    & 1.255e-02 \\
+    \bottomrule
+  \end{tabular}
+
+  \vspace{8pt}
+
+  \textbf{(b) Stress errors}
+
+  \vspace{2pt}
+
+  \setlength{\tabcolsep}{8pt}
+  \begin{tabular}{@{}lrrr@{}}
+    \toprule
+    Trial space
+    & $e_{\sigma_{11}}$
+    & $e_{\sigma_{22}}$
+    & $e_{\sigma_{12}}$ \\
+    \midrule
+    MLP
+    & 8.075e-03
+    & 5.882e-04
+    & 6.420e-03 \\
+
+    Chebyshev KAN
+    & \textbf{4.279e-03}
+    & 3.514e-04
+    & \textbf{2.756e-03} \\
+
+    Legendre KAN
+    & 4.610e-03
+    & \textbf{3.285e-04}
+    & 3.013e-03 \\
+
+    Gaussian RBF-KAN
+    & 6.374e-03
+    & 4.846e-04
+    & 4.263e-03 \\
+
+    B-spline KAN
+    & 2.574e-02
+    & 1.660e-03
+    & 1.255e-02 \\
+    \bottomrule
+  \end{tabular}
+\end{table*}

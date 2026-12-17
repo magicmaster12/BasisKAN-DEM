@@ -1,0 +1,122 @@
+{
+  "format_version": 1,
+  "model": "legendre",
+  "layers": [
+    2,
+    24,
+    24,
+    24,
+    2
+  ],
+  "basis_count": 6,
+  "entries": [
+    {
+      "label": "initial",
+      "stage": "initial",
+      "global_step": 0,
+      "stage_step": 0,
+      "energy": 0.5512624168774638,
+      "elapsed_time_s": 0.1835019810241647,
+      "file": "initial.pt"
+    },
+    {
+      "label": "adam_step000500",
+      "stage": "adam",
+      "global_step": 500,
+      "stage_step": 500,
+      "energy": null,
+      "elapsed_time_s": 43.77641147299437,
+      "file": "adam_step000500.pt"
+    },
+    {
+      "label": "adam_step001000",
+      "stage": "adam",
+      "global_step": 1000,
+      "stage_step": 1000,
+      "energy": null,
+      "elapsed_time_s": 87.13306243601255,
+      "file": "adam_step001000.pt"
+    },
+    {
+      "label": "adam_step001500",
+      "stage": "adam",
+      "global_step": 1500,
+      "stage_step": 1500,
+      "energy": null,
+      "elapsed_time_s": 130.45835177303525,
+      "file": "adam_step001500.pt"
+    },
+    {
+      "label": "adam_step002000",
+      "stage": "adam",
+      "global_step": 2000,
+      "stage_step": 2000,
+      "energy": null,
+      "elapsed_time_s": 173.796467288048,
+      "file": "adam_step002000.pt"
+    },
+    {
+      "label": "adam_step002500",
+      "stage": "adam",
+      "global_step": 2500,
+      "stage_step": 2500,
+      "energy": null,
+      "elapsed_time_s": 217.13561944203684,
+      "file": "adam_step002500.pt"
+    },
+    {
+      "label": "adam_end",
+      "stage": "adam",
+      "global_step": 3000,
+      "stage_step": 3000,
+      "energy": 0.41062136373227015,
+      "elapsed_time_s": 260.47062830702635,
+      "file": "adam_end.pt"
+    },
+    {
+      "label": "lbfgs_step000500",
+      "stage": "lbfgs",
+      "global_step": 3500,
+      "stage_step": 500,
+      "energy": null,
+      "elapsed_time_s": 349.0685294030118,
+      "file": "lbfgs_step000500.pt"
+    },
+    {
+      "label": "lbfgs_step001000",
+      "stage": "lbfgs",
+      "global_step": 4000,
+      "stage_step": 1000,
+      "energy": null,
+      "elapsed_time_s": 437.63836745201843,
+      "file": "lbfgs_step001000.pt"
+    },
+    {
+      "label": "lbfgs_step001500",
+      "stage": "lbfgs",
+      "global_step": 4500,
+      "stage_step": 1500,
+      "energy": null,
+      "elapsed_time_s": 526.2215873190435,
+      "file": "lbfgs_step001500.pt"
+    },
+    {
+      "label": "lbfgs_step002000",
+      "stage": "lbfgs",
+      "global_step": 5000,
+      "stage_step": 2000,
+      "energy": null,
+      "elapsed_time_s": 614.8082732509938,
+      "file": "lbfgs_step002000.pt"
+    },
+    {
+      "label": "lbfgs_end",
+      "stage": "lbfgs",
+      "global_step": 5300,
+      "stage_step": 2300,
+      "energy": 0.4096914517039333,
+      "elapsed_time_s": 668.3244628240354,
+      "file": "lbfgs_end.pt"
+    }
+  ]
+}

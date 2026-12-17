@@ -1,0 +1,1040 @@
+INCLUDED (526 files, 52.8 MB)
+  C:\Users\magic\Desktop\BasisKAN-DEM\.gitattributes  248
+  C:\Users\magic\Desktop\BasisKAN-DEM\.gitignore  356
+  C:\Users\magic\Desktop\BasisKAN-DEM\LICENSE  1103
+  C:\Users\magic\Desktop\BasisKAN-DEM\README.md  4010
+  C:\Users\magic\Desktop\BasisKAN-DEM\README_CN.md  2367
+  C:\Users\magic\Desktop\BasisKAN-DEM\docs\paper_mapping.md  1789
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\KAN_NN\__init__.py  1679
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\KAN_NN\bspline.py  3711
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\KAN_NN\chebyshev.py  1990
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\KAN_NN\gaussian_rbf.py  2293
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\KAN_NN\legendre.py  2044
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\KAN_NN\mlp.py  1808
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\README.md  1780
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\analyze_kirchhoff_optimization.py  33388
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\figures\fig_reference_and_normalized_errors.png  1146397
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\figures\simply_supported_kirchhoff_plate.png  238974
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\paper_outputs_kirchhoff\mechanism\fig_energy_hessian_correlation_after_adam.pdf  23041
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\paper_outputs_kirchhoff\mechanism\fig_energy_hessian_correlation_after_adam.png  221692
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\paper_outputs_kirchhoff\mechanism\fig_energy_hessian_metrics.pdf  26163
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\paper_outputs_kirchhoff\mechanism\fig_energy_hessian_metrics.png  235097
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\paper_outputs_kirchhoff\mechanism\fig_energy_hessian_spectra.pdf  30942
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\paper_outputs_kirchhoff\mechanism\fig_energy_hessian_spectra.png  322350
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\paper_outputs_kirchhoff\mechanism\fig_optimizer_phase_reduction.pdf  25914
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\paper_outputs_kirchhoff\mechanism\fig_optimizer_phase_reduction.png  350124
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\paper_outputs_kirchhoff\mechanism\kirchhoff_optimization_mechanism.json  27865
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\paper_outputs_kirchhoff\mechanism\table_kirchhoff_optimization_mechanism.csv  2032
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\paper_outputs_kirchhoff\summary_metrics.csv  1066
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\paper_outputs_kirchhoff\table_kirchhoff_five_models.tex  1004
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\paper_outputs_kirchhoff_plate\summary_metrics.csv  1070
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\paper_outputs_kirchhoff_plate\table_kirchhoff_five_models.tex  883
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\postprocess_kirchhoff_plate.py  17721
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\bspline_gauss_triangle\all_metrics.json  1236
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\bspline_gauss_triangle\bspline\config.json  1414
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\bspline_gauss_triangle\bspline\history.csv  4576
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\bspline_gauss_triangle\bspline\metrics.json  1164
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\bspline_gauss_triangle\reference_energy.json  464
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\chebyshev_gauss_triangle\all_metrics.json  1238
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\chebyshev_gauss_triangle\chebyshev\config.json  1414
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\chebyshev_gauss_triangle\chebyshev\history.csv  5556
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\chebyshev_gauss_triangle\chebyshev\metrics.json  1166
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\chebyshev_gauss_triangle\reference_energy.json  464
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\gaussian_rbf_gauss_triangle\all_metrics.json  1245
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\gaussian_rbf_gauss_triangle\gaussian_rbf\config.json  1423
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\gaussian_rbf_gauss_triangle\gaussian_rbf\history.csv  5534
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\gaussian_rbf_gauss_triangle\gaussian_rbf\metrics.json  1173
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\gaussian_rbf_gauss_triangle\reference_energy.json  464
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\legendre_gauss_triangle\all_metrics.json  1231
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\legendre_gauss_triangle\legendre\config.json  1411
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\legendre_gauss_triangle\legendre\history.csv  5574
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\legendre_gauss_triangle\legendre\metrics.json  1159
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\legendre_gauss_triangle\reference_energy.json  464
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\mlp_gauss_triangle\all_metrics.json  1234
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\mlp_gauss_triangle\mlp\config.json  1404
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\mlp_gauss_triangle\mlp\history.csv  5985
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\mlp_gauss_triangle\mlp\metrics.json  1162
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff\mlp_gauss_triangle\reference_energy.json  464
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff_ablation\chebyshev_degree_3\all_metrics.json  1234
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff_ablation\chebyshev_degree_3\chebyshev\config.json  1422
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff_ablation\chebyshev_degree_3\chebyshev\history.csv  5777
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff_ablation\chebyshev_degree_3\chebyshev\metrics.json  1162
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff_ablation\chebyshev_degree_3\reference_energy.json  464
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff_ablation\chebyshev_degree_5\all_metrics.json  1242
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff_ablation\chebyshev_degree_5\chebyshev\config.json  1422
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff_ablation\chebyshev_degree_5\chebyshev\history.csv  5814
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff_ablation\chebyshev_degree_5\chebyshev\metrics.json  1170
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff_ablation\chebyshev_degree_5\reference_energy.json  464
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff_ablation\chebyshev_degree_7\chebyshev\config.json  1422
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\results_kirchhoff_ablation\chebyshev_degree_7\reference_energy.json  464
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\solve_kirchhoff_plate_gaussian.py  33723
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\tables\table_kirchhoff_cost.tex  791
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\01_kirchhoff_plate\tables\table_kirchhoff_five_models.tex  958
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\KAN_NN\__init__.py  246
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\KAN_NN\bspline.py  3584
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\KAN_NN\chebyshev.py  2050
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\KAN_NN\factory.py  2809
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\KAN_NN\gaussian_rbf.py  2252
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\KAN_NN\legendre.py  2088
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\KAN_NN\mlp.py  880
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\README.md  3231
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\figures\example2_fig_error_histories.png  972814
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\figures\example2_fig_reference_and_normalized_errors.png  2793486
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\figures\example2_fig_summary_errors.png  341416
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\figures\quarter_hole_setup.png  32311
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\paper_outputs_quarter_hole\summary_metrics.csv  1306
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\paper_outputs_quarter_hole\table_quarter_hole_five_models.tex  1209
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\postprocess_quarter_hole.py  15927
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\postprocess_quarter_hole_revised_v2.py  17278
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\requirements.txt  51
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\results_quarter_hole\bspline\config.json  693
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\results_quarter_hole\bspline\history.csv  9207
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\results_quarter_hole\bspline\metrics.json  1153
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\results_quarter_hole\bspline\quadrature.json  245
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\results_quarter_hole\chebyshev\config.json  698
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\results_quarter_hole\chebyshev\history.csv  15417
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\results_quarter_hole\chebyshev\metrics.json  1163
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\results_quarter_hole\chebyshev\quadrature.json  245
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\results_quarter_hole\gaussian_rbf\config.json  704
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\results_quarter_hole\gaussian_rbf\history.csv  15150
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\results_quarter_hole\gaussian_rbf\metrics.json  1160
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\results_quarter_hole\gaussian_rbf\quadrature.json  245
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\results_quarter_hole\legendre\config.json  696
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\results_quarter_hole\legendre\history.csv  15334
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\results_quarter_hole\legendre\metrics.json  1161
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\results_quarter_hole\legendre\quadrature.json  245
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\results_quarter_hole\mlp\config.json  686
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\results_quarter_hole\mlp\history.csv  14096
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\results_quarter_hole\mlp\metrics.json  1151
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\results_quarter_hole\mlp\quadrature.json  245
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\solve_quarter_hole_kan_dem.py  21824
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\tables\table_quarter_hole_cost.tex  758
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\02_quarter_hole\tables\table_quarter_hole_five_models.tex  1760
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\FE_GRADIENT_README.md  3821
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\KAN_NN\__init__.py  356
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\KAN_NN\basis_functions.py  7989
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\KAN_NN\bspline.py  10636
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\KAN_NN\chebyshev.py  1634
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\KAN_NN\factory.py  743
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\KAN_NN\gaussian_rbf.py  4342
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\KAN_NN\layers.py  3390
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\KAN_NN\legendre.py  3226
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\KAN_NN\mlp.py  1229
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\README.md  4257
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\README_CN.md  3528
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\check_fe_gradient.py  1813
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\convert_comsol_fullfield.py  2674
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\data\README.md  593
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\data\hole stress.txt  1013398
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\data\tip_stress.txt  758316
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures\example3_geometry_bc.png  28162
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures\example3_hole_curves_pair.png  1073906
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures\example3_normalized_errors_lambda01.png  1614659
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures\example3_normalized_errors_lambda05.png  1810153
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures\example3_normalized_errors_lambda1.png  1864868
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures\hole_stresses_aspect_1.png  742280
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures\summary.csv  2153
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures\summary.json  5115
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures_paper_lambda0.1\fullfield_metrics_lambda_0.1.csv  998
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures_paper_lambda0.1\paper_metrics_lambda_0.1.csv  1294
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures_paper_lambda0.1\paper_metrics_lambda_0.1.json  3075
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures_paper_lambda0.1\paper_metrics_lambda_0.1.tex  1647
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures_paper_lambda0.1\selected_cases.json  908
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures_paper_lambda0.5\fullfield_metrics_lambda_0.5.csv  997
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures_paper_lambda0.5\paper_metrics_lambda_0.5.csv  1298
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures_paper_lambda0.5\paper_metrics_lambda_0.5.json  3079
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures_paper_lambda0.5\paper_metrics_lambda_0.5.tex  1628
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures_paper_lambda0.5\selected_cases.json  908
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures_paper_lambda1\paper_metrics_lambda_1.csv  1301
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures_paper_lambda1\paper_metrics_lambda_1.json  3082
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures_paper_lambda1\paper_metrics_lambda_1.tex  1625
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\figures_paper_lambda1\selected_cases.json  915
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\generate_ellipse_mesh.py  6547
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\plot_single_case_normalized_errors.py  5255
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\plot_stress_fields.py  4342
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\postprocess_results.py  22253
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\postprocess_saved_model.py  4714
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\requirements.txt  52
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\bspline_grid5_order3\config.json  917
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\bspline_grid5_order3\history.csv  1991
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\bspline_grid5_order3\hole_fem_comparison.csv  212424
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\bspline_grid5_order3\hole_stress.csv  376923
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\bspline_grid5_order3\metrics.json  1921
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\bspline_grid5_order3\tip_fem_comparison.csv  210644
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\bspline_grid5_order3\tip_path.csv  66946
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\chebyshev_degree4_ad_eq1e-5_tr1e-3\config.json  994
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\chebyshev_degree4_ad_eq1e-5_tr1e-3\history.csv  3800
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\chebyshev_degree4_ad_eq1e-5_tr1e-3\metrics.json  2009
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\chebyshev_degree4_ad_lbfgs2000\config.json  983
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\chebyshev_degree4_ad_lbfgs2000\history.csv  1758
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\chebyshev_degree4_ad_lbfgs2000\metrics.json  1990
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\chebyshev_degree4_fe_medium\config.json  1062
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\chebyshev_degree4_fe_medium\history.csv  2001
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\chebyshev_degree4_fe_medium\metrics.json  2104
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\chebyshev_degree4_n80000\config.json  925
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\chebyshev_degree4_n80000\history.csv  2007
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\chebyshev_degree4_n80000\hole_fem_comparison.csv  212436
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\chebyshev_degree4_n80000\hole_stress.csv  376191
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\chebyshev_degree4_n80000\metrics.json  1928
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\chebyshev_degree4_n80000\tip_fem_comparison.csv  210560
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\chebyshev_degree4_n80000\tip_path.csv  66909
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\gaussian_rbf_count5\config.json  926
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\gaussian_rbf_count5\history.csv  1986
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\gaussian_rbf_count5\hole_fem_comparison.csv  212601
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\gaussian_rbf_count5\hole_stress.csv  376354
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\gaussian_rbf_count5\metrics.json  1930
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\gaussian_rbf_count5\tip_fem_comparison.csv  210607
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\gaussian_rbf_count5\tip_path.csv  66941
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\legendre_degree4\config.json  915
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\legendre_degree4\history.csv  1991
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\legendre_degree4\hole_fem_comparison.csv  212509
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\legendre_degree4\hole_stress.csv  376904
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\legendre_degree4\metrics.json  1919
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\legendre_degree4\tip_fem_comparison.csv  210751
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\legendre_degree4\tip_path.csv  67001
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\mlp_width67_depth4\config.json  907
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\mlp_width67_depth4\history.csv  1980
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\mlp_width67_depth4\hole_fem_comparison.csv  212395
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\mlp_width67_depth4\hole_stress.csv  376066
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\mlp_width67_depth4\metrics.json  1912
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\mlp_width67_depth4\tip_fem_comparison.csv  209993
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.1\mlp_width67_depth4\tip_path.csv  66655
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\bspline_grid5_order3\config.json  917
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\bspline_grid5_order3\history.csv  2007
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\bspline_grid5_order3\hole_fem_comparison.csv  217725
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\bspline_grid5_order3\hole_stress.csv  375859
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\bspline_grid5_order3\metrics.json  1926
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\bspline_grid5_order3\tip_fem_comparison.csv  209409
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\bspline_grid5_order3\tip_path.csv  66669
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\chebyshev_degree4_n80000\config.json  925
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\chebyshev_degree4_n80000\history.csv  2008
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\chebyshev_degree4_n80000\hole_fem_comparison.csv  217727
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\chebyshev_degree4_n80000\hole_stress.csv  376454
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\chebyshev_degree4_n80000\metrics.json  1936
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\chebyshev_degree4_n80000\tip_fem_comparison.csv  210081
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\chebyshev_degree4_n80000\tip_path.csv  66995
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\gaussian_rbf_count5\config.json  926
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\gaussian_rbf_count5\history.csv  1996
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\gaussian_rbf_count5\hole_fem_comparison.csv  217576
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\gaussian_rbf_count5\hole_stress.csv  375381
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\gaussian_rbf_count5\metrics.json  1934
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\gaussian_rbf_count5\tip_fem_comparison.csv  209288
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\gaussian_rbf_count5\tip_path.csv  66618
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\legendre_degree4\config.json  915
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\legendre_degree4\history.csv  1999
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\legendre_degree4\hole_fem_comparison.csv  217817
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\legendre_degree4\hole_stress.csv  375837
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\legendre_degree4\metrics.json  1926
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\legendre_degree4\tip_fem_comparison.csv  209338
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\legendre_degree4\tip_path.csv  66635
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\mlp_width67_depth4\config.json  907
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\mlp_width67_depth4\history.csv  1995
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\mlp_width67_depth4\hole_fem_comparison.csv  217830
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\mlp_width67_depth4\hole_stress.csv  376527
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\mlp_width67_depth4\metrics.json  1912
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\mlp_width67_depth4\tip_fem_comparison.csv  210073
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_0.5\mlp_width67_depth4\tip_path.csv  66981
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\bspline_grid5_lbfgs400\config.json  891
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\bspline_grid5_lbfgs400\history.csv  1514
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\bspline_grid5_lbfgs400\hole_fem_comparison.csv  212748
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\bspline_grid5_lbfgs400\hole_stress.csv  482782
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\bspline_grid5_lbfgs400\metrics.json  1738
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\bspline_grid5_lbfgs400\tip_fem_comparison.csv  210211
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\bspline_grid5_lbfgs400\tip_path.csv  67041
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\bspline_grid5_order3\config.json  890
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\bspline_grid5_order3\history.csv  2006
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\bspline_grid5_order3\metrics.json  1731
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\chebyshev_degree4\config.json  795
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\chebyshev_degree4\history.csv  3982
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\chebyshev_degree4\hole_fem_comparison.csv  212718
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\chebyshev_degree4\hole_stress.csv  481990
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\chebyshev_degree4\metrics.json  1692
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\chebyshev_degree4\tip_fem_comparison.csv  210024
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\chebyshev_degree4\tip_path.csv  66939
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\chebyshev_degree4_n80000_lbfgs1000\config.json  928
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\chebyshev_degree4_n80000_lbfgs1000\history.csv  2000
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\chebyshev_degree4_n80000_lbfgs1000\metrics.json  1946
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\chebyshev_degree4_n80000_tr1e-4\config.json  928
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\chebyshev_degree4_n80000_tr1e-4\history.csv  2365
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\chebyshev_degree4_n80000_tr1e-4\metrics.json  1943
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\chebyshev_degree6\config.json  847
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\chebyshev_degree6\history.csv  1999
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\chebyshev_degree6\metrics.json  1856
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\gaussian_rbf_k5_width1.5\config.json  923
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\gaussian_rbf_k5_width1.5\history.csv  2005
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\gaussian_rbf_k5_width1.5\hole_fem_comparison.csv  212794
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\gaussian_rbf_k5_width1.5\hole_stress.csv  481734
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\gaussian_rbf_k5_width1.5\metrics.json  1938
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\gaussian_rbf_k5_width1.5\tip_fem_comparison.csv  210005
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\gaussian_rbf_k5_width1.5\tip_path.csv  66938
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\legendre_degree4\config.json  888
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\legendre_degree4\history.csv  2017
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\legendre_degree4\hole_fem_comparison.csv  212724
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\legendre_degree4\hole_stress.csv  481955
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\legendre_degree4\metrics.json  1898
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\legendre_degree4\tip_fem_comparison.csv  209910
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\legendre_degree4\tip_path.csv  66884
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\mlp_width30_depth4\config.json  880
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\mlp_width30_depth4\history.csv  2003
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\mlp_width30_depth4\metrics.json  1887
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\mlp_width67_depth4\config.json  880
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\mlp_width67_depth4\history.csv  2809
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\mlp_width67_depth4\hole_fem_comparison.csv  212812
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\mlp_width67_depth4\hole_stress.csv  481917
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\mlp_width67_depth4\metrics.json  1888
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\mlp_width67_depth4\tip_fem_comparison.csv  209339
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\results\aspect_1\mlp_width67_depth4\tip_path.csv  66616
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\run_ablation.py  3596
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\scripts\run_full_ablation.sh  475
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\scripts\run_quick.sh  295
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\solid_mechanics\__init__.py  1092
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\solid_mechanics\problem.py  7169
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\solid_mechanics\quadrature.py  11286
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\tables\example3_combined_metrics.tex  4030
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\train_ellipse_plate.py  27344
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\03_elliptic_hole\train_ellipse_plate_fe.py  49779
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\DEM_solver\__init__.py  147
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\DEM_solver\geometry.py  7427
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\DEM_solver\mechanics.py  7927
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\DEM_solver\quadrature.py  5300
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\KAN_NN\__init__.py  1678
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\KAN_NN\bspline.py  3711
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\KAN_NN\chebyshev.py  1990
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\KAN_NN\gaussian_rbf.py  2293
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\KAN_NN\legendre.py  2044
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\KAN_NN\mlp.py  1802
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\README.md  1003
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\README_CN.md  3942
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\analyze_edge_bases.py  28260
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\figures\figure_example4_l2_history.png  850230
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\figures\figure_example4_selected_fields_and_errors.png  2788228
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\figures\porous_plate_setup.png  147330
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\basis_mechanisms_lbfgs3000\analysis_config.json  562
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\basis_mechanisms_lbfgs3000\basis_conditioning_metrics.csv  10251
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\basis_mechanisms_lbfgs3000\basis_profiles_derivatives.pdf  57024
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\basis_mechanisms_lbfgs3000\basis_profiles_derivatives.png  1363314
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\basis_mechanisms_lbfgs3000\continuous_basis_conditioning.tex  393
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\basis_mechanisms_lbfgs3000\continuous_gram_spectra.pdf  26035
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\basis_mechanisms_lbfgs3000\continuous_gram_spectra.png  360453
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\basis_mechanisms_lbfgs3000\edge_input_statistics.csv  2396
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\basis_mechanisms_lbfgs3000\empirical_basis_conditioning.tex  1140
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\basis_mechanisms_lbfgs3000\empirical_condition_numbers.pdf  27771
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\basis_mechanisms_lbfgs3000\empirical_condition_numbers.png  414697
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\basis_mechanisms_lbfgs3000\empirical_gram_spectra.pdf  42741
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\basis_mechanisms_lbfgs3000\empirical_gram_spectra.png  794046
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\tables_lbfgs1500\example4_metrics.csv  1169
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\tables_lbfgs1500\example4_metrics_compact.tex  798
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\tables_lbfgs1500\example4_metrics_full.tex  1144
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\tables_lbfgs3000\example4_metrics.csv  1172
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\tables_lbfgs3000\example4_metrics_compact.tex  799
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\tables_lbfgs3000\example4_metrics_full.tex  1140
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\tables_lbfgs500\example4_metrics.csv  1146
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\tables_lbfgs500\example4_metrics_compact.tex  798
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs\tables_lbfgs500\example4_metrics_full.tex  1152
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\basis_mechanisms\analysis_config.json  543
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\basis_mechanisms\basis_conditioning_metrics.csv  10250
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\basis_mechanisms\continuous_basis_conditioning.tex  393
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\basis_mechanisms\edge_input_statistics.csv  2396
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\basis_mechanisms\empirical_basis_conditioning.tex  1140
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_bspline.csv  131765
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_chebyshev.csv  134503
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_gaussian_rbf.csv  137493
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_heatmaps_bspline.pdf  60184
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_heatmaps_bspline.png  236503
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_heatmaps_chebyshev.pdf  60452
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_heatmaps_chebyshev.png  237435
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_heatmaps_gaussian_rbf.pdf  59350
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_heatmaps_gaussian_rbf.png  237467
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_heatmaps_legendre.pdf  57120
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_heatmaps_legendre.png  233954
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_legendre.csv  132883
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_ranking_bspline.pdf  20942
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_ranking_bspline.png  364991
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_ranking_chebyshev.pdf  20301
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_ranking_chebyshev.png  364833
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_ranking_gaussian_rbf.pdf  21949
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_ranking_gaussian_rbf.png  376152
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_ranking_legendre.pdf  20681
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_ranking_legendre.png  360276
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_summary_bspline.json  372
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_summary_chebyshev.json  371
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_summary_gaussian_rbf.json  374
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\edge_activity_summary_legendre.json  371
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\learned_edge_evolution_bspline.pdf  88936
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\learned_edge_evolution_bspline.png  1028237
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\learned_edge_evolution_chebyshev.pdf  118842
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\learned_edge_evolution_gaussian_rbf.pdf  65156
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\learned_edge_evolution_gaussian_rbf.png  847427
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\learned_edge_evolution_legendre.pdf  112086
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\learned_edge_evolution_legendre.png  1097157
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\selected_edges_bspline.csv  902
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\selected_edges_chebyshev.csv  948
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\selected_edges_gaussian_rbf.csv  1006
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\learned_edges\selected_edges_legendre.csv  925
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\tables\example4_metrics.csv  1172
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\tables\example4_metrics_compact.tex  799
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_edge_checkpoints\tables\example4_metrics_full.tex  1140
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_legendre2300\tables\example4_metrics.csv  1170
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_legendre2300\tables\example4_metrics_compact.tex  799
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\paper_outputs_legendre2300\tables\example4_metrics_full.tex  1140
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\plot_checkpoint_edge_functions.py  10172
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\postprocess_paper.py  13431
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\reference\geometry_porous_3ellipses.json  750
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\requirements.txt  51
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_edge_checkpoints\bspline\checkpoints\manifest.json  3189
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_edge_checkpoints\bspline\config.json  1125
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_edge_checkpoints\bspline\history.csv  14473
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_edge_checkpoints\bspline\metrics.json  934
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_edge_checkpoints\chebyshev\checkpoints\manifest.json  3189
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_edge_checkpoints\chebyshev\config.json  1129
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_edge_checkpoints\chebyshev\history.csv  14671
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_edge_checkpoints\chebyshev\metrics.json  934
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_edge_checkpoints\gaussian_rbf\checkpoints\manifest.json  3189
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_edge_checkpoints\gaussian_rbf\config.json  1135
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_edge_checkpoints\gaussian_rbf\history.csv  14429
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_edge_checkpoints\gaussian_rbf\metrics.json  938
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_edge_checkpoints\legendre\checkpoints\manifest.json  2952
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_edge_checkpoints\legendre\config.json  1127
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_edge_checkpoints\legendre\history.csv  13045
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_edge_checkpoints\legendre\metrics.json  934
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs1500\bspline\config.json  1061
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs1500\bspline\history.csv  11101
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs1500\bspline\metrics.json  848
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs1500\chebyshev\config.json  1065
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs1500\chebyshev\history.csv  11280
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs1500\chebyshev\metrics.json  852
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs1500\gaussian_rbf\config.json  1071
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs1500\gaussian_rbf\history.csv  11064
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs1500\gaussian_rbf\metrics.json  852
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs1500\legendre\config.json  1063
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs1500\legendre\history.csv  11253
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs1500\legendre\metrics.json  852
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs1500\mlp\config.json  1053
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs1500\mlp\history.csv  10965
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs1500\mlp\metrics.json  843
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs2300\legendre\config.json  1062
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs2300\legendre\history.csv  25301
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs2300\legendre\metrics.json  850
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs3000\bspline\config.json  1061
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs3000\bspline\history.csv  14469
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs3000\bspline\metrics.json  851
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs3000\chebyshev\config.json  1065
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs3000\chebyshev\history.csv  14667
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs3000\chebyshev\metrics.json  851
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs3000\gaussian_rbf\config.json  1071
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs3000\gaussian_rbf\history.csv  14419
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs3000\gaussian_rbf\metrics.json  854
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs3000\legendre\config.json  1063
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs3000\legendre\history.csv  14631
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs3000\legendre\metrics.json  852
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs3000\mlp\config.json  1053
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs3000\mlp\history.csv  14290
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs3000\mlp\metrics.json  842
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs500\bspline\config.json  1050
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs500\bspline\history.csv  8885
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs500\bspline\metrics.json  845
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs500\chebyshev\config.json  1054
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs500\chebyshev\history.csv  9045
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs500\chebyshev\metrics.json  848
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs500\gaussian_rbf\config.json  1060
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs500\gaussian_rbf\history.csv  8866
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs500\gaussian_rbf\metrics.json  849
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs500\legendre\config.json  1052
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs500\legendre\history.csv  9010
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs500\legendre\metrics.json  848
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs500\mlp\config.json  1042
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs500\mlp\history.csv  8771
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_lbfgs500\mlp\metrics.json  834
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_post_legendre2300\bspline\config.json  1061
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_post_legendre2300\bspline\history.csv  14469
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_post_legendre2300\bspline\metrics.json  851
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_post_legendre2300\chebyshev\config.json  1065
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_post_legendre2300\chebyshev\history.csv  14667
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_post_legendre2300\chebyshev\metrics.json  851
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_post_legendre2300\gaussian_rbf\config.json  1071
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_post_legendre2300\gaussian_rbf\history.csv  14419
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_post_legendre2300\gaussian_rbf\metrics.json  854
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_post_legendre2300\legendre\config.json  1062
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_post_legendre2300\legendre\history.csv  25301
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_post_legendre2300\legendre\metrics.json  850
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_post_legendre2300\mlp\config.json  1053
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_post_legendre2300\mlp\history.csv  14290
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\results_post_legendre2300\mlp\metrics.json  842
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\run_five_models.py  3546
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\solve_porous_kan_dem.py  17538
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\04_porous_cavities\tables\example4_metrics_full.tex  1293
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\DEM_solver\__init__.py  147
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\DEM_solver\geometry.py  6507
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\DEM_solver\mechanics.py  9540
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\DEM_solver\quadrature.py  4538
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\KAN_NN\__init__.py  1685
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\KAN_NN\bspline.py  3711
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\KAN_NN\chebyshev.py  1990
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\KAN_NN\gaussian_rbf.py  2293
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\KAN_NN\legendre.py  2044
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\KAN_NN\mlp.py  1802
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\README.md  1166
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\README_CN.md  4856
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\analyze_edge_bases.py  28247
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\figures\figure_example5_interface_profiles.pdf  37866
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\figures\figure_example5_interface_profiles.png  521416
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\figures\figure_example5_l2_history.pdf  57208
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\figures\figure_example5_l2_history.png  725108
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\figures\figure_example5_selected_fields_and_errors.pdf  2669442
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\figures\figure_example5_setup.pdf  14783
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\figures\figure_example5_setup.png  136954
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\paper_outputs\figures\figure_example5_interface_profiles.pdf  37866
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\paper_outputs\figures\figure_example5_interface_profiles.png  521416
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\paper_outputs\figures\figure_example5_l2_history.pdf  57208
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\paper_outputs\figures\figure_example5_l2_history.png  725108
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\paper_outputs\figures\figure_example5_selected_fields_and_errors.pdf  2669442
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\paper_outputs\figures\figure_example5_setup.pdf  14783
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\paper_outputs\figures\figure_example5_setup.png  136954
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\paper_outputs\tables\example5_interface_profiles.csv  255511
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\paper_outputs\tables\example5_metrics.csv  2099
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\paper_outputs\tables\example5_metrics_compact.tex  978
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\paper_outputs\tables\example5_metrics_full.tex  1087
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\paper_outputs\tables\example5_metrics_summary.json  4342
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\plot_checkpoint_edge_functions.py  10172
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\postprocess_paper.py  21797
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\reference\generate_fem_reference.py  13351
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\reference\geometry_heterogeneous_3ellipses.json  634
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\reference\heterogeneous_fem_summary.json  405
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\requirements.txt  62
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\results_lbfgs3000\bspline\checkpoints\manifest.json  1320
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\results_lbfgs3000\bspline\config.json  1301
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\results_lbfgs3000\bspline\history.csv  14475
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\results_lbfgs3000\bspline\metrics.json  1052
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\results_lbfgs3000\chebyshev\checkpoints\manifest.json  1322
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\results_lbfgs3000\chebyshev\config.json  1305
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\results_lbfgs3000\chebyshev\history.csv  14577
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\results_lbfgs3000\chebyshev\metrics.json  1050
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\results_lbfgs3000\gaussian_rbf\checkpoints\manifest.json  1324
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\results_lbfgs3000\gaussian_rbf\config.json  1311
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\results_lbfgs3000\gaussian_rbf\history.csv  14431
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\results_lbfgs3000\gaussian_rbf\metrics.json  1053
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\results_lbfgs3000\legendre\checkpoints\manifest.json  1321
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\results_lbfgs3000\legendre\config.json  1303
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\results_lbfgs3000\legendre\history.csv  14536
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\results_lbfgs3000\legendre\metrics.json  1050
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\results_lbfgs3000\mlp\checkpoints\manifest.json  1315
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\results_lbfgs3000\mlp\config.json  1293
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\results_lbfgs3000\mlp\history.csv  14389
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\results_lbfgs3000\mlp\metrics.json  1043
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\run_five_models.py  3596
+  C:\Users\magic\Desktop\BasisKAN-DEM\examples\05_heterogeneous\solve_heterogeneous_kan_dem.py  19886
+  C:\Users\magic\Desktop\BasisKAN-DEM\requirements.txt  55
+  C:\Users\magic\Desktop\BasisKAN-DEM\scripts\run_all.sh  680
+
+EXCLUDED (511 files, 1076.1 MB)
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\paper_outputs_quarter_hole\fig_reference_and_normalized_errors.pdf  92291525  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs_edge_checkpoints\figures\figure_example4_selected_fields_and_errors.pdf  64389901  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs_legendre2300\figures\figure_example4_selected_fields_and_errors.pdf  64389901  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs\figures_lbfgs3000\figure_example4_selected_fields_and_errors.pdf  64336263  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs\figures_lbfgs1500\figure_example4_selected_fields_and_errors.pdf  63853284  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs\figures_lbfgs500\figure_example4_selected_fields_and_errors.pdf  61610448  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_ad_lbfgs2000\fields.npz  44552471  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_ad_eq1e-5_tr1e-3\fields.npz  44544867  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_fe_medium\fields.npz  44176642  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\paper_outputs\figures\figure_example5_selected_fields_and_errors.png  16900611  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\results_quarter_hole\chebyshev\fields.npz  15902552  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\results_quarter_hole\legendre\fields.npz  15901767  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\results_quarter_hole\bspline\fields.npz  15897832  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\results_quarter_hole\mlp\fields.npz  15896718  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\results_quarter_hole\gaussian_rbf\fields.npz  15895766  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\reference\heterogeneous_fem_mesh.msh  11522108  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\data\comsol_lambda0.1_fullfield.csv  7160723  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\data\comsol_lambda0.5_fullfield.csv  6877628  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\paper_outputs_quarter_hole\fig_reference_and_normalized_errors.png  6875082  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\data\comsol_lambda1_fullfield.csv  6504274  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\reference\porous_comsol_reference.npz  6096417  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\reference\comsol_reference.npz  6053598  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\reference\heterogeneous_fem_reference.npz  5751223  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_fe_medium\fe_mesh_and_quadrature_points.png  5501898  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\legendre\fields.npz  5405204  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\gaussian_rbf\fields.npz  5405189  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\mlp\fields.npz  5404487  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\bspline\fields.npz  5404315  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\chebyshev\fields.npz  5403080  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs500\legendre\fields.npz  5020792  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\chebyshev\fields.npz  5020786  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs3000\chebyshev\fields.npz  5020786  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_post_legendre2300\chebyshev\fields.npz  5020786  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs3000\legendre\fields.npz  5020309  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs500\bspline\fields.npz  5020302  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs1500\legendre\fields.npz  5020243  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs1500\chebyshev\fields.npz  5020210  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\legendre\fields.npz  5020186  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs2300\legendre\fields.npz  5020186  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_post_legendre2300\legendre\fields.npz  5020186  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs1500\bspline\fields.npz  5019792  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs500\chebyshev\fields.npz  5019121  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\bspline\fields.npz  5018620  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs3000\bspline\fields.npz  5018620  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_post_legendre2300\bspline\fields.npz  5018620  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\gaussian_rbf\fields.npz  5017549  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs3000\gaussian_rbf\fields.npz  5017549  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_post_legendre2300\gaussian_rbf\fields.npz  5017549  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs3000\mlp\fields.npz  5016513  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_post_legendre2300\mlp\fields.npz  5016513  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs1500\mlp\fields.npz  5016146  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs1500\gaussian_rbf\fields.npz  5015845  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs500\gaussian_rbf\fields.npz  5014979  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs500\mlp\fields.npz  5014573  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff\fig_reference_and_normalized_errors.pdf  4585247  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs\figures_lbfgs3000\figure_example4_selected_fields_and_errors.png  4305115  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs_edge_checkpoints\figures\figure_example4_selected_fields_and_errors.png  4303910  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs_legendre2300\figures\figure_example4_selected_fields_and_errors.png  4303910  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff\fig_reference_and_normalized_errors.png  4303179  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\figures_paper_lambda1\paper_fields_normalized_errors_lambda_1.png  4242691  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs_edge_checkpoints\learned_edges\learned_edge_evolution_chebyshev.png  4193232  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs\figures_lbfgs1500\figure_example4_selected_fields_and_errors.png  4045937  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff_plate\fig_reference_and_normalized_errors.pdf  3997537  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\figures_paper_lambda0.5\paper_fields_normalized_errors_lambda_0.png  3914936  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff_plate\fig_reference_and_normalized_errors.png  3869936  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs\figures_lbfgs500\figure_example4_selected_fields_and_errors.png  3503107  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_fe_medium\fe_fields_raw.npz  3318914  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs_edge_checkpoints\basis_mechanisms\basis_profiles_derivatives.png  3272745  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\figures_paper_lambda0.1\paper_fields_normalized_errors_lambda_0.png  3182025  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\bspline_grid5_order3\fields.npz  2805812  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_n80000\fields.npz  2805776  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\legendre_degree4\fields.npz  2805324  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\gaussian_rbf_count5\fields.npz  2805140  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\mlp_width67_depth4\fields.npz  2804756  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.5\chebyshev_degree4_n80000\fields.npz  2585829  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.5\mlp_width67_depth4\fields.npz  2585766  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.5\bspline_grid5_order3\fields.npz  2585737  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.5\gaussian_rbf_count5\fields.npz  2585516  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.5\legendre_degree4\fields.npz  2585458  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\paper_outputs_quarter_hole\fig_hole_stress_profiles.png  2497168  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\paper_outputs_quarter_hole\fig_error_histories.png  2395927  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\bspline_grid5_order3\fields.npz  2311951  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\bspline_grid5_lbfgs400\fields.npz  2308572  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree6\fields.npz  2308491  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree4\fields.npz  2308204  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\mlp_width67_depth4\fields.npz  2308200  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\legendre_degree4\fields.npz  2308120  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree4_n80000_tr1e-4\fields.npz  2308090  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\gaussian_rbf_k5_width1.5\fields.npz  2308017  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree4_n80000_lbfgs1000\fields.npz  2307970  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\mlp_width30_depth4\fields.npz  2307190  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\figures_paper_lambda0.5\paper_hole_curves_lambda_0.png  1966050  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\figures_paper_lambda1\paper_hole_curves_lambda_1.png  1848768  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\data\fem_fields_lambda0.1.npz  1839741  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\figures_paper_lambda0.1\paper_hole_curves_lambda_0.png  1805616  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs_edge_checkpoints\basis_mechanisms\empirical_gram_spectra.png  1728615  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_fe_medium\quadrature.npz  1707375  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\data\fem_fields_lambda0.5.npz  1703844  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_ad_eq1e-5_tr1e-3\stress_fields_chebyshev.png  1666586  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs\figures_lbfgs3000\figure_example4_l2_history.png  1657062  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs_legendre2300\figures\figure_example4_l2_history.png  1647482  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_fe_medium\stress_fields_chebyshev.png  1644980  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs_edge_checkpoints\figures\figure_example4_l2_history.png  1635160  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\meshes\ellipse_lambda0.1_medium.msh  1612633  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs\figures_lbfgs1500\figure_example4_l2_history.png  1578610  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\data\fem_fields_lambda1.npz  1524492  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs\figures_lbfgs500\figure_example4_l2_history.png  1455863  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff\bspline_gauss_triangle\bspline\fields.npz  1257120  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff\mlp_gauss_triangle\mlp\fields.npz  1257020  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff\chebyshev_gauss_triangle\chebyshev\fields.npz  1256949  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff_ablation\chebyshev_degree_5\chebyshev\fields.npz  1256932  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff_ablation\chebyshev_degree_3\chebyshev\fields.npz  1256849  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff\legendre_gauss_triangle\legendre\fields.npz  1256748  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff\gaussian_rbf_gauss_triangle\gaussian_rbf\fields.npz  1256591  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_ad_eq1e-5_tr1e-3\quadrature.npz  1227985  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\bspline_grid5_order3\quadrature.npz  1217103  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_ad_lbfgs2000\quadrature.npz  1217103  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_n80000\quadrature.npz  1217103  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\gaussian_rbf_count5\quadrature.npz  1217103  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\legendre_degree4\quadrature.npz  1217103  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\mlp_width67_depth4\quadrature.npz  1217103  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.5\bspline_grid5_order3\quadrature.npz  1207502  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.5\chebyshev_degree4_n80000\quadrature.npz  1207502  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.5\gaussian_rbf_count5\quadrature.npz  1207502  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.5\legendre_degree4\quadrature.npz  1207502  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.5\mlp_width67_depth4\quadrature.npz  1207502  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree4_n80000_tr1e-4\quadrature.npz  1197077  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree4_n80000_lbfgs1000\quadrature.npz  1186145  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff\fig_field_profile_comparison.png  1013959  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff_plate\fig_field_profile_comparison.png  972636  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\mlp_width67_depth4\stress_fields_chebyshev.png  847547  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\gaussian_rbf_count5\stress_fields_chebyshev.png  835158  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\figures_paper_lambda1\paper_fields_normalized_errors_lambda_1.pdf  831879  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\bspline_grid5_order3\stress_fields_chebyshev.png  819534  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\paper_outputs_quarter_hole\fig_summary_errors.png  813605  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_n80000\stress_fields_chebyshev.png  811345  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\legendre_degree4\stress_fields_chebyshev.png  810075  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs_edge_checkpoints\basis_mechanisms\empirical_condition_numbers.png  809871  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\figures_paper_lambda0.5\paper_fields_normalized_errors_lambda_0.pdf  755763  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\figures_paper_lambda0.1\paper_fields_normalized_errors_lambda_0.pdf  728104  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\bspline_grid5_lbfgs400\stress_fields_chebyshev.png  712792  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree4\stress_fields_chebyshev.png  708991  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\gaussian_rbf_k5_width1.5\stress_fields_chebyshev.png  701431  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs_edge_checkpoints\basis_mechanisms\continuous_gram_spectra.png  684842  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff_plate\fig_l2_error_history.png  618722  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\bspline_grid5_order3\stress_fields_chebyshev.png  505427  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\bspline\quadrature.npz  501342  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\chebyshev\quadrature.npz  501342  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\gaussian_rbf\quadrature.npz  501342  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\legendre\quadrature.npz  501342  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\mlp\quadrature.npz  501342  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_ad_eq1e-5_tr1e-3\hole_stress.csv  482912  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\bspline_grid5_order3\hole_stress.csv  482892  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_fe_medium\hole_stress.csv  482802  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_ad_lbfgs2000\hole_stress.csv  482550  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\mlp_width30_depth4\hole_stress.csv  482267  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree6\hole_stress.csv  482054  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff\fig_summary_errors.png  481019  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff_ablation\chebyshev_degree_7\common_samples.npz  459453  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff_plate\fig_summary_errors.png  420809  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree4_n80000_lbfgs1000\hole_stress.csv  376830  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree4_n80000_tr1e-4\hole_stress.csv  376130  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff\bspline_gauss_triangle\common_samples.npz  365937  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff\chebyshev_gauss_triangle\common_samples.npz  365937  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff\gaussian_rbf_gauss_triangle\common_samples.npz  365937  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff\legendre_gauss_triangle\common_samples.npz  365937  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff\mlp_gauss_triangle\common_samples.npz  365937  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff_ablation\chebyshev_degree_3\common_samples.npz  365937  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff_ablation\chebyshev_degree_5\common_samples.npz  365937  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\bspline\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\chebyshev\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\gaussian_rbf\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\legendre\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs1500\bspline\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs1500\chebyshev\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs1500\gaussian_rbf\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs1500\legendre\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs1500\mlp\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs2300\legendre\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs3000\bspline\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs3000\chebyshev\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs3000\gaussian_rbf\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs3000\legendre\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs3000\mlp\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs500\bspline\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs500\chebyshev\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs500\gaussian_rbf\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs500\legendre\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs500\mlp\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_post_legendre2300\bspline\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_post_legendre2300\chebyshev\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_post_legendre2300\gaussian_rbf\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_post_legendre2300\legendre\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_post_legendre2300\mlp\quadrature.npz  349033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff\mechanism\gaussian_rbf_after_adam_energy_hessian.npz  267002  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff\mechanism\gaussian_rbf_final_energy_hessian.npz  266937  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\bspline_grid5_lbfgs400\quadrature.npz  265086  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\bspline_grid5_order3\quadrature.npz  265086  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree4\quadrature.npz  265086  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree6\quadrature.npz  265086  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\gaussian_rbf_k5_width1.5\quadrature.npz  265086  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\legendre_degree4\quadrature.npz  265086  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\mlp_width30_depth4\quadrature.npz  265086  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\mlp_width67_depth4\quadrature.npz  265086  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\bspline_grid5_order3\model.pt  245607  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.5\bspline_grid5_order3\model.pt  245607  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\bspline_grid5_lbfgs400\model.pt  245607  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\bspline_grid5_order3\model.pt  245607  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\bspline_grid5_order3\hole_fem_comparison.csv  212852  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\mlp_width30_depth4\hole_fem_comparison.csv  212793  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree4_n80000_lbfgs1000\hole_fem_comparison.csv  212771  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree6\hole_fem_comparison.csv  212768  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree4_n80000_tr1e-4\hole_fem_comparison.csv  212738  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_fe_medium\hole_fem_comparison.csv  212489  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_ad_eq1e-5_tr1e-3\hole_fem_comparison.csv  212445  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_ad_lbfgs2000\hole_fem_comparison.csv  212370  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_ad_eq1e-5_tr1e-3\tip_fem_comparison.csv  210574  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_fe_medium\tip_fem_comparison.csv  210090  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_ad_lbfgs2000\tip_fem_comparison.csv  210011  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\bspline_grid5_order3\tip_fem_comparison.csv  209556  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree4_n80000_lbfgs1000\tip_fem_comparison.csv  209441  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree4_n80000_tr1e-4\tip_fem_comparison.csv  209438  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\mlp_width30_depth4\tip_fem_comparison.csv  209355  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\results_quarter_hole\bspline\hole_profile.npz  173719  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\results_quarter_hole\chebyshev\hole_profile.npz  173005  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\results_quarter_hole\legendre\hole_profile.npz  172946  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\results_quarter_hole\gaussian_rbf\hole_profile.npz  172939  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\results_quarter_hole\mlp\hole_profile.npz  172916  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree6\model.pt  161881  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\gaussian_rbf_count5\model.pt  119606  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.5\gaussian_rbf_count5\model.pt  119606  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\gaussian_rbf_k5_width1.5\model.pt  119606  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\mlp_width67_depth4\model.pt  117189  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.5\mlp_width67_depth4\model.pt  117189  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\mlp_width67_depth4\model.pt  117125  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_fe_medium\model.pt  116953  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_ad_eq1e-5_tr1e-3\model.pt  116889  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_ad_lbfgs2000\model.pt  116889  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_n80000\model.pt  116825  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.5\chebyshev_degree4_n80000\model.pt  116825  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree4_n80000_lbfgs1000\model.pt  116825  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree4_n80000_tr1e-4\model.pt  116825  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\legendre_degree4\model.pt  116761  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.5\legendre_degree4\model.pt  116761  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\legendre_degree4\model.pt  116761  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree4\model.pt  116675  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff\mechanism\chebyshev_final_energy_hessian.npz  105221  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff\mechanism\chebyshev_after_adam_energy_hessian.npz  105142  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff\mechanism\legendre_after_adam_energy_hessian.npz  103380  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff\mechanism\legendre_final_energy_hessian.npz  103334  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff_ablation\chebyshev_degree_7\chebyshev\model_after_adam.pt  82615  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\paper_outputs_quarter_hole\fig_hole_stress_profiles.pdf  78380  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\figures_paper_lambda1\paper_hole_curves_lambda_1.pdf  76304  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\figures_paper_lambda0.5\paper_hole_curves_lambda_0.pdf  73454  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\paper_outputs_quarter_hole\fig_error_histories.pdf  72374  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\figures_paper_lambda0.1\paper_hole_curves_lambda_0.pdf  72028  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff\mechanism\bspline_final_energy_hessian.npz  67110  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff\mechanism\bspline_after_adam_energy_hessian.npz  67065  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree6\tip_path.csv  66974  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_ad_eq1e-5_tr1e-3\tip_path.csv  66932  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\bspline_grid5_order3\tip_path.csv  66742  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_fe_medium\tip_path.csv  66683  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree4_n80000_tr1e-4\tip_path.csv  66675  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\chebyshev_degree4_n80000_lbfgs1000\tip_path.csv  66673  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_0.1\chebyshev_degree4_ad_lbfgs2000\tip_path.csv  66640  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\mlp_width30_depth4\tip_path.csv  66633  comparison csv of a non-cited run
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\results_quarter_hole\mlp\model_after_adam.pt  64395  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\results_quarter_hole\mlp\model.pt  64241  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\chebyshev\checkpoints\lbfgs_step001500.pt  64031  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\gaussian_rbf\checkpoints\lbfgs_step001500.pt  64031  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\legendre\checkpoints\lbfgs_step001500.pt  64031  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\gaussian_rbf\checkpoints\adam_step001500.pt  64021  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\bspline\checkpoints\lbfgs_step001500.pt  63967  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\gaussian_rbf\checkpoints\lbfgs_end.pt  63961  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\bspline\checkpoints\adam_step001500.pt  63957  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\chebyshev\checkpoints\adam_step001500.pt  63957  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\legendre\checkpoints\adam_step001500.pt  63957  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\mlp\checkpoints\lbfgs_step001500.pt  63939  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\mlp\checkpoints\adam_step001500.pt  63925  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\bspline\checkpoints\lbfgs_end.pt  63897  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\chebyshev\checkpoints\lbfgs_end.pt  63897  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\legendre\checkpoints\lbfgs_end.pt  63897  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\bspline\checkpoints\adam_end.pt  63887  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\chebyshev\checkpoints\adam_end.pt  63887  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\gaussian_rbf\checkpoints\adam_end.pt  63887  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\legendre\checkpoints\adam_end.pt  63887  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\bspline\checkpoints\initial.pt  63877  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\chebyshev\checkpoints\initial.pt  63877  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\gaussian_rbf\checkpoints\initial.pt  63877  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\legendre\checkpoints\initial.pt  63877  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\mlp\model.pt  63857  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\mlp\checkpoints\lbfgs_end.pt  63841  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\bspline\checkpoints\lbfgs_step000500.pt  63839  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\bspline\checkpoints\lbfgs_step001000.pt  63839  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\bspline\checkpoints\lbfgs_step001500.pt  63839  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\bspline\checkpoints\lbfgs_step002000.pt  63839  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\bspline\checkpoints\lbfgs_step002500.pt  63839  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\chebyshev\checkpoints\lbfgs_step000500.pt  63839  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\chebyshev\checkpoints\lbfgs_step001000.pt  63839  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\chebyshev\checkpoints\lbfgs_step001500.pt  63839  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\chebyshev\checkpoints\lbfgs_step002000.pt  63839  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\chebyshev\checkpoints\lbfgs_step002500.pt  63839  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\gaussian_rbf\checkpoints\lbfgs_step000500.pt  63839  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\gaussian_rbf\checkpoints\lbfgs_step001000.pt  63839  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\gaussian_rbf\checkpoints\lbfgs_step001500.pt  63839  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\gaussian_rbf\checkpoints\lbfgs_step002000.pt  63839  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\gaussian_rbf\checkpoints\lbfgs_step002500.pt  63839  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\legendre\checkpoints\lbfgs_step000500.pt  63839  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\legendre\checkpoints\lbfgs_step001000.pt  63839  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\legendre\checkpoints\lbfgs_step001500.pt  63839  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\legendre\checkpoints\lbfgs_step002000.pt  63839  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\bspline\checkpoints\adam_step000500.pt  63829  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\bspline\checkpoints\adam_step001000.pt  63829  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\bspline\checkpoints\adam_step001500.pt  63829  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\bspline\checkpoints\adam_step002000.pt  63829  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\bspline\checkpoints\adam_step002500.pt  63829  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\chebyshev\checkpoints\adam_step000500.pt  63829  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\chebyshev\checkpoints\adam_step001000.pt  63829  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\chebyshev\checkpoints\adam_step001500.pt  63829  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\chebyshev\checkpoints\adam_step002000.pt  63829  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\chebyshev\checkpoints\adam_step002500.pt  63829  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\gaussian_rbf\checkpoints\adam_step000500.pt  63829  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\gaussian_rbf\checkpoints\adam_step001000.pt  63829  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\gaussian_rbf\checkpoints\adam_step001500.pt  63829  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\gaussian_rbf\checkpoints\adam_step002000.pt  63829  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\gaussian_rbf\checkpoints\adam_step002500.pt  63829  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\legendre\checkpoints\adam_step000500.pt  63829  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\legendre\checkpoints\adam_step001000.pt  63829  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\legendre\checkpoints\adam_step001500.pt  63829  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\legendre\checkpoints\adam_step002000.pt  63829  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\legendre\checkpoints\adam_step002500.pt  63829  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\mlp\checkpoints\adam_end.pt  63827  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff\mlp_gauss_triangle\mlp\model_after_adam.pt  63819  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\mlp\checkpoints\initial.pt  63813  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\bspline\checkpoints\lbfgs_end.pt  63769  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\chebyshev\checkpoints\lbfgs_end.pt  63769  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\gaussian_rbf\checkpoints\lbfgs_end.pt  63769  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\legendre\checkpoints\lbfgs_end.pt  63769  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\bspline\checkpoints\adam_end.pt  63759  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\chebyshev\checkpoints\adam_end.pt  63759  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\gaussian_rbf\checkpoints\adam_end.pt  63759  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\legendre\checkpoints\adam_end.pt  63759  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff\mlp_gauss_triangle\mlp\model_final.pt  63749  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\gaussian_rbf\checkpoints\initial.pt  63749  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\bspline\checkpoints\initial.pt  63685  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\chebyshev\checkpoints\initial.pt  63685  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\legendre\checkpoints\initial.pt  63685  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs1500\mlp\model.pt  63601  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs3000\mlp\model.pt  63601  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs500\mlp\model.pt  63601  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_post_legendre2300\mlp\model.pt  63601  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\bspline\model.pt  63561  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\chebyshev\model.pt  63561  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\gaussian_rbf\model.pt  63561  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\results_lbfgs3000\legendre\model.pt  63561  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\results_quarter_hole\bspline\model_after_adam.pt  63479  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\results_quarter_hole\chebyshev\model_after_adam.pt  63479  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\results_quarter_hole\gaussian_rbf\model_after_adam.pt  63479  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\results_quarter_hole\legendre\model_after_adam.pt  63479  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\gaussian_rbf\model.pt  63433  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\bspline\model.pt  63369  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\chebyshev\model.pt  63369  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_edge_checkpoints\legendre\model.pt  63369  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs1500\bspline\model.pt  63369  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs1500\chebyshev\model.pt  63369  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs1500\gaussian_rbf\model.pt  63369  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs1500\legendre\model.pt  63369  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs2300\legendre\model.pt  63369  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs3000\bspline\model.pt  63369  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs3000\chebyshev\model.pt  63369  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs3000\gaussian_rbf\model.pt  63369  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs3000\legendre\model.pt  63369  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs500\gaussian_rbf\model.pt  63369  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_post_legendre2300\bspline\model.pt  63369  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_post_legendre2300\chebyshev\model.pt  63369  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_post_legendre2300\gaussian_rbf\model.pt  63369  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_post_legendre2300\legendre\model.pt  63369  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs500\bspline\model.pt  63305  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs500\chebyshev\model.pt  63305  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\results_lbfgs500\legendre\model.pt  63305  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\results_quarter_hole\bspline\model.pt  63113  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\results_quarter_hole\chebyshev\model.pt  63113  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\results_quarter_hole\gaussian_rbf\model.pt  63113  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\results_quarter_hole\legendre\model.pt  63113  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs_legendre2300\figures\figure_example4_l2_history.pdf  63082  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff\bspline_gauss_triangle\bspline\model_after_adam.pt  63031  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff\chebyshev_gauss_triangle\chebyshev\model_after_adam.pt  63031  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff\gaussian_rbf_gauss_triangle\gaussian_rbf\model_after_adam.pt  63031  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff\legendre_gauss_triangle\legendre\model_after_adam.pt  63031  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff_ablation\chebyshev_degree_5\chebyshev\model_after_adam.pt  63031  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff\bspline_gauss_triangle\bspline\model_final.pt  62981  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff\chebyshev_gauss_triangle\chebyshev\model_final.pt  62981  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff\gaussian_rbf_gauss_triangle\gaussian_rbf\model_final.pt  62981  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff\legendre_gauss_triangle\legendre\model_final.pt  62981  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff_ablation\chebyshev_degree_5\chebyshev\model_final.pt  62981  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs\figures_lbfgs3000\figure_example4_l2_history.pdf  58389  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs_edge_checkpoints\figures\figure_example4_l2_history.pdf  58132  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs_edge_checkpoints\basis_mechanisms\basis_profiles_derivatives.pdf  57024  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs\figures_lbfgs1500\figure_example4_l2_history.pdf  52856  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs\figures_lbfgs500\figure_example4_l2_history.pdf  48979  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff\fig_field_profile_comparison.pdf  48446  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff_plate\fig_field_profile_comparison.pdf  47945  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff_ablation\chebyshev_degree_3\chebyshev\model_after_adam.pt  43447  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\results_kirchhoff_ablation\chebyshev_degree_3\chebyshev\model_final.pt  43397  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs_edge_checkpoints\basis_mechanisms\empirical_gram_spectra.pdf  42757  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\run_five_models_lbfgs3000.log  35959  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\__pycache__\train_ellipse_plate_fe.cpython-39.pyc  35033  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\run_five_models_lbfgs3000.log  32916  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\run_edge_checkpoints.log  30368  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff_plate\fig_l2_error_history.pdf  29813  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\aspect_1\mlp_width30_depth4\model.pt  28485  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\paper_outputs_quarter_hole\fig_summary_errors.pdf  28202  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs_edge_checkpoints\basis_mechanisms\empirical_condition_numbers.pdf  27775  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\run_five_models_lbfgs1500.log  26613  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff\fig_summary_errors.pdf  26552  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs_edge_checkpoints\basis_mechanisms\continuous_gram_spectra.pdf  26035  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\paper_outputs_kirchhoff_plate\fig_summary_errors.pdf  25934  figure dir not canonical
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\postprocess_results(2).py  25922  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs\basis_mechanisms_lbfgs3000\gram_matrices.npz  24700  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs_edge_checkpoints\basis_mechanisms\gram_matrices.npz  24699  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\__pycache__\solve_kirchhoff_plate_gaussian.cpython-39.pyc  24222  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\__pycache__\train_ellipse_plate.cpython-39.pyc  20382  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\postprocess_kirchhoff_plate(2).py  19354  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\__pycache__\postprocess_results.cpython-39.pyc  16981  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\chebyshev_lambda0.1_quick_lbfgs1500.log  11605  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\legendre_lbfgs2300.log  10138  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\solid_mechanics\__pycache__\quadrature.cpython-39.pyc  9954  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\DEM_solver\__pycache__\mechanics.cpython-39.pyc  9034  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\KAN_NN\__pycache__\bspline.cpython-39.pyc  8199  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\DEM_solver\__pycache__\mechanics.cpython-39.pyc  7864  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\DEM_solver\__pycache__\geometry.cpython-39.pyc  7794  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\solid_mechanics\__pycache__\problem.cpython-39.pyc  7603  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\KAN_NN\__pycache__\basis_functions.cpython-39.pyc  7229  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\DEM_solver\__pycache__\geometry.cpython-39.pyc  6908  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\chebyshev_lambda0.1_degree6_stress_enhanced.log  6561  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\DEM_solver\__pycache__\quadrature.cpython-39.pyc  4622  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\KAN_NN\__pycache__\gaussian_rbf.cpython-39.pyc  4569  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\chebyshev_lambda0.1_ad_eq1e-5_tr1e-3.log  4154  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\KAN_NN\__pycache__\layers.cpython-39.pyc  4080  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\mlp_width67_depth4.log  4024  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\KAN_NN\__pycache__\bspline.cpython-39.pyc  3960  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\KAN_NN\__pycache__\bspline.cpython-39.pyc  3956  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\KAN_NN\__pycache__\bspline.cpython-39.pyc  3953  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\KAN_NN\__pycache__\legendre.cpython-39.pyc  3785  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\KAN_NN\__pycache__\bspline.cpython-39.pyc  3757  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\DEM_solver\__pycache__\quadrature.cpython-39.pyc  3694  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\bspline_lambda0.1_grid5_order3.log  3440  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\bspline_lambda0.5_grid5_order3.log  3440  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\bspline_grid5_order3.log  3438  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\KAN_NN\__pycache__\factory.cpython-39.pyc  3338  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\gaussian_rbf_k5_width1.5.log  3306  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\gaussian_rbf_lambda0.1_count5.log  3303  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\gaussian_rbf_lambda0.5_count5.log  3303  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\chebyshev_lambda0.1_fe_medium.log  3147  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\chebyshev_degree4_n80000_lbfgs1000.log  2958  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\chebyshev_degree4_n80000_tr1e-4.log  2955  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\chebyshev_lambda0.1_degree4_n80000.log  2950  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\chebyshev_lambda0.5_degree4_n80000.log  2950  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\legendre_lambda0.1_degree4.log  2919  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\legendre_lambda0.5_degree4.log  2919  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\legendre_degree4.log  2917  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\KAN_NN\__pycache__\gaussian_rbf.cpython-39.pyc  2878  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\mlp_lambda0.1_width67_depth4.log  2876  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\mlp_lambda0.5_width67_depth4.log  2876  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\KAN_NN\__pycache__\gaussian_rbf.cpython-39.pyc  2874  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\chebyshev_lambda0.1_ad_lbfgs2000.log  2874  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\mlp_width30_depth4.log  2873  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\KAN_NN\__pycache__\gaussian_rbf.cpython-39.pyc  2871  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\KAN_NN\__pycache__\gaussian_rbf.cpython-39.pyc  2837  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\KAN_NN\__pycache__\legendre.cpython-39.pyc  2811  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\KAN_NN\__pycache__\chebyshev.cpython-39.pyc  2803  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\KAN_NN\__pycache__\legendre.cpython-39.pyc  2688  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\KAN_NN\__pycache__\legendre.cpython-39.pyc  2684  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\KAN_NN\__pycache__\legendre.cpython-39.pyc  2681  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\KAN_NN\__pycache__\chebyshev.cpython-39.pyc  2661  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\KAN_NN\__pycache__\chebyshev.cpython-39.pyc  2657  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\KAN_NN\__pycache__\chebyshev.cpython-39.pyc  2654  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\bspline_grid5_lbfgs400.log  2612  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\KAN_NN\__pycache__\mlp.cpython-39.pyc  2556  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\KAN_NN\__pycache__\mlp.cpython-39.pyc  2554  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\KAN_NN\__pycache__\mlp.cpython-39.pyc  2547  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs_edge_checkpoints\edge_pruning.log  2381  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\KAN_NN\__pycache__\chebyshev.cpython-39.pyc  2350  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\chebyshev_degree6.log  2248  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\KAN_NN\__pycache__\__init__.cpython-39.pyc  1920  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Kirchhoff_Plate_Example1\KAN_NN\__pycache__\__init__.cpython-39.pyc  1910  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\KAN_NN\__pycache__\__init__.cpython-39.pyc  1906  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\KAN_NN\__pycache__\mlp.cpython-39.pyc  1809  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\KAN_NN\__pycache__\mlp.cpython-39.pyc  1566  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\analyze_edge_bases_lbfgs3000.log  1369  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs_edge_checkpoints\basis_analysis.log  1341  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\postprocess_lambda_0.1.log  1289  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\KAN_NN\__pycache__\factory.cpython-39.pyc  1232  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\solid_mechanics\__pycache__\__init__.cpython-39.pyc  975  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\postprocess_lambda0.1.log  789  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\postprocess_lambda0.5.log  789  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\postprocess_lambda1.log  767  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\KAN_NN\__pycache__\__init__.cpython-39.pyc  531  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\results\chebyshev_degree4_refined.log  388  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Elastic_Plate_Example2_Clean\KAN_NN\__pycache__\__init__.cpython-39.pyc  387  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\paper_outputs_edge_checkpoints\learned_edges.log  356  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\DEM_solver\__pycache__\__init__.cpython-39.pyc  327  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\DEM_solver\__pycache__\__init__.cpython-39.pyc  320  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\run_five_models.log  149  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\postprocess_legendre2300.log  129  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\postprocess_lbfgs1500.log  92  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\postprocess_lbfgs3000.log  92  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Heterogeneous_Example5_Clean\postprocess.log  86  excluded by rule
+  C:\Users\magic\Desktop\Basis-KAN\Porous_Example4_Clean\postprocess.log  72  excluded by rule
+  D:\KAN_DEM\BasisKAN-Paper\figures\example3_hole_curves_pair.pdf  0  paper figure missing
+  C:\Users\magic\Desktop\Basis-KAN\ellipse_plate_multi_kan_dem3\cd  0  excluded by rule

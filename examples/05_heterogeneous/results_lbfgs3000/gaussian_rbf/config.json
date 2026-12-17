@@ -1,0 +1,66 @@
+{
+  "model": "gaussian_rbf",
+  "basis_count": 6,
+  "bspline_degree": 3,
+  "rbf_width": 1.5,
+  "width": 24,
+  "depth": 3,
+  "mlp_width": -1,
+  "matrix_young": 210000.0,
+  "matrix_poisson": 0.3,
+  "inclusion_young": 262500.0,
+  "inclusion_poisson": 0.3,
+  "plate_width": 1.0,
+  "plate_height": 1.0,
+  "macro_strain": 0.001,
+  "ellipses": [
+    {
+      "cx": 0.32,
+      "cy": 0.72,
+      "a": 0.135,
+      "b": 0.06,
+      "angle_deg": 55.0
+    },
+    {
+      "cx": 0.7,
+      "cy": 0.7,
+      "a": 0.105,
+      "b": 0.09,
+      "angle_deg": 90.0
+    },
+    {
+      "cx": 0.5,
+      "cy": 0.32,
+      "a": 0.16,
+      "b": 0.065,
+      "angle_deg": -20.0
+    }
+  ],
+  "quad_nx": 61,
+  "quad_ny": 61,
+  "quad_boundary_points": 160,
+  "quad_ring_scales": [
+    0.75,
+    0.9,
+    1.0,
+    1.1,
+    1.25,
+    1.5
+  ],
+  "quad_order": 2,
+  "adam_steps": 3000,
+  "lbfgs_steps": 3000,
+  "learning_rate": 0.0005,
+  "seed": 42,
+  "device": "cuda",
+  "grid_size": 301,
+  "profile_ellipse_index": 0,
+  "profile_points": 1001,
+  "profile_span": 1.8,
+  "reference_npz": "reference/heterogeneous_fem_reference.npz",
+  "history_stride": 4,
+  "log_every": 100,
+  "save_checkpoints": true,
+  "checkpoint_every": 1500,
+  "output": "results_lbfgs3000/gaussian_rbf"
+}

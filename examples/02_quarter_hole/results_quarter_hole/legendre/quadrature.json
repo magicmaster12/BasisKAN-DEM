@@ -1,0 +1,9 @@
+{
+  "rule": "Dunavant degree-5, 7 points per triangle",
+  "nodes": 1630,
+  "triangles": 2960,
+  "points": 20720,
+  "integrated_area": 0.9685845781211203,
+  "exact_area": 0.968584073464102,
+  "area_relative_error": 5.210255176719014e-07
+}

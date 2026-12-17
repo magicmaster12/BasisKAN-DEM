@@ -1,0 +1,15 @@
+{
+  "U": 0.0008512552656446087,
+  "W": 0.0017025105238316486,
+  "Pi": -0.0008512552581870399,
+  "field_convention": "physical; v=w, m=M",
+  "side_length": 1.0,
+  "rigidity": 1.0,
+  "load": 1.0,
+  "navier_terms": 35,
+  "quadrature": "7-point Dunavant degree-5 Gaussian rule on two triangles per square cell",
+  "quadrature_cells_per_side": 38,
+  "quadrature_points": 20216,
+  "quadrature_weight_sum": 0.9999999999999991,
+  "validation_points": 20000
+}

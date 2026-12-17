@@ -1,0 +1,16 @@
+{
+  "root": "results_edge_checkpoints",
+  "cases": {
+    "chebyshev": "results_edge_checkpoints/chebyshev",
+    "legendre": "results_edge_checkpoints/legendre",
+    "gaussian_rbf": "results_edge_checkpoints/gaussian_rbf",
+    "bspline": "results_edge_checkpoints/bspline"
+  },
+  "sample_size": 4096,
+  "quadrature_order": 512,
+  "spectrum_threshold": 1e-10,
+  "derivative_conventions": {
+    "continuous": "derivatives of B_k(z) with respect to z",
+    "empirical": "derivatives of B_k(tanh(x)) with respect to pre-tanh x"
+  }
+}

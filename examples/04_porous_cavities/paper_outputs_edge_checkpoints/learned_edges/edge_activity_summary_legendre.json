@@ -1,0 +1,26 @@
+{
+  "1": {
+    "inactive": 0,
+    "weak": 0,
+    "moderate": 5,
+    "active": 43
+  },
+  "2": {
+    "inactive": 1,
+    "weak": 26,
+    "moderate": 266,
+    "active": 283
+  },
+  "3": {
+    "inactive": 0,
+    "weak": 2,
+    "moderate": 126,
+    "active": 448
+  },
+  "4": {
+    "inactive": 0,
+    "weak": 0,
+    "moderate": 11,
+    "active": 37
+  }
+}

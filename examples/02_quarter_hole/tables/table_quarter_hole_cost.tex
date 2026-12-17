@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Computational cost of the five trial spaces for the quarter plate
+  with a circular hole. Bold values denote the lowest value in each column.}
+  \label{tab:quarter_hole_five_models_cost}
+  \small
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{@{}lrrr@{}}
+    \toprule
+    Trial space & Time (s) & Params & Mem. (MB) \\
+    \midrule
+    MLP              & \textbf{256.0} & \textbf{7,487} & \textbf{51.5} \\
+    Chebyshev KAN    & 566.7          & 7,488          & 108.7 \\
+    Legendre KAN     & 594.9          & 7,488          & 86.6 \\
+    RBF-KAN          & 485.7          & 7,488          & 150.7 \\
+    B-spline KAN     & 1232.2         & 7,488          & 210.2 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

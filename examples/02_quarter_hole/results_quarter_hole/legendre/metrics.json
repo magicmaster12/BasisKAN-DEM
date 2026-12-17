@@ -1,0 +1,38 @@
+{
+  "model": "legendre",
+  "layers": [
+    2,
+    24,
+    24,
+    24,
+    2
+  ],
+  "parameters": 7488,
+  "training_time_s": 594.9240559960017,
+  "peak_gpu_memory_mb": 86.55810546875,
+  "final_normalized_energy": 0.4707256947111778,
+  "quadrature": {
+    "rule": "Dunavant degree-5, 7 points per triangle",
+    "nodes": 1630,
+    "triangles": 2960,
+    "points": 20720,
+    "integrated_area": 0.9685845781211203,
+    "exact_area": 0.968584073464102,
+    "area_relative_error": 5.210255176719014e-07
+  },
+  "hard_constraints": true,
+  "kan_base_branch": false,
+  "kan_layer_bias": false,
+  "relative_l2_u1": 5.702483355178517e-05,
+  "relative_l2_u2": 1.9340790893444832e-05,
+  "relative_l2_e11": 0.0011953061215410343,
+  "relative_l2_e22": 0.00033049891007921775,
+  "relative_l2_e12": 0.0030132828478448394,
+  "relative_l2_s11": 0.00461011779598208,
+  "relative_l2_s22": 0.00032853132012978294,
+  "relative_l2_s12": 0.003013282847844821,
+  "hole_traction_rms": 1.2615090217093572,
+  "hole_relative_l2_s11": 0.010723802405278019,
+  "hole_relative_l2_s22": 0.0026078786485653634,
+  "hole_relative_l2_s12": 0.004844865426474166
+}

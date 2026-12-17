@@ -1,0 +1,81 @@
+\begin{table*}[htbp]
+  \centering
+  \caption{Stress relative $L_2$ errors and training time for the three hole
+  aspect ratios. Bold values denote the lowest error or training time for
+  each aspect ratio.}
+  \label{tab:example3_combined_metrics}
+  \small
+
+  \textbf{(a) Full-field errors and training time}
+
+  \vspace{2pt}
+  \setlength{\tabcolsep}{2.5pt}
+  \begin{tabular}{@{}clrrrrr@{}}
+    \toprule
+    $\lambda$ & Method
+    & $e_{\sigma_{xx}}^{\Omega}$
+    & $e_{\sigma_{yy}}^{\Omega}$
+    & $e_{\sigma_{xy}}^{\Omega}$
+    & $e_{\sigma_{\mathrm{vM}}}^{\Omega}$
+    & Time (s) \\
+    \midrule
+    \multirow{5}{*}{1.0}
+      & MLP              & 1.898e-01 & 1.882e-02          & 1.209e-01 & 1.733e-02          & \textbf{137.6} \\
+      & Chebyshev KAN    & \textbf{9.009e-02} & 1.330e-02 & \textbf{6.953e-02} & \textbf{1.286e-02} & 475.5 \\
+      & Legendre KAN     & 1.290e-01 & \textbf{1.196e-02} & 7.511e-02 & 1.293e-02          & 254.8 \\
+      & Gaussian RBF-KAN & 1.328e-01 & 1.340e-02          & 8.769e-02 & 1.501e-02          & 202.7 \\
+      & B-spline KAN     & 1.274e-01 & 2.090e-02          & 1.091e-01 & 2.049e-02          & 375.0 \\
+    \midrule
+    \multirow{5}{*}{0.5}
+      & MLP              & 2.719e-01 & 3.100e-02          & 1.702e-01 & 2.851e-02          & \textbf{92.7} \\
+      & Chebyshev KAN    & \textbf{4.995e-02} & \textbf{9.160e-03} & 4.535e-02 & \textbf{9.200e-03} & 575.3 \\
+      & Legendre KAN     & 8.489e-02 & 1.173e-02          & 6.451e-02 & 1.178e-02          & 577.9 \\
+      & Gaussian RBF-KAN & 1.191e-01 & 1.479e-02          & 8.462e-02 & 1.582e-02          & 565.1 \\
+      & B-spline KAN     & 5.199e-02 & 1.444e-02          & \textbf{4.319e-02} & 1.371e-02 & 1472.9 \\
+    \midrule
+    \multirow{5}{*}{0.1}
+      & MLP              & 2.908e-01 & 1.166e-01          & 3.416e-01 & 8.866e-02          & \textbf{92.7} \\
+      & Chebyshev KAN    & \textbf{6.473e-02} & 3.495e-02 & \textbf{4.402e-02} & 2.473e-02 & 572.5 \\
+      & Legendre KAN     & 9.090e-02 & \textbf{3.417e-02} & 5.647e-02 & \textbf{2.405e-02} & 580.1 \\
+      & Gaussian RBF-KAN & 3.908e-01 & 1.268e-01          & 3.885e-01 & 9.793e-02          & 577.4 \\
+      & B-spline KAN     & 6.687e-02 & 3.616e-02          & 4.795e-02 & 2.618e-02          & 1476.1 \\
+    \bottomrule
+  \end{tabular}
+
+  \vspace{8pt}
+  \textbf{(b) Hole-boundary errors}
+
+  \vspace{2pt}
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}clrrrr@{}}
+    \toprule
+    $\lambda$ & Method
+    & $e_{\sigma_{xx}}^{\Gamma_h}$
+    & $e_{\sigma_{yy}}^{\Gamma_h}$
+    & $e_{\sigma_{xy}}^{\Gamma_h}$
+    & $e_{\sigma_{\mathrm{vM}}}^{\Gamma_h}$ \\
+    \midrule
+    \multirow{5}{*}{1.0}
+      & MLP              & 1.413e-01 & 4.738e-02 & 6.204e-02 & 2.027e-02 \\
+      & Chebyshev KAN    & \textbf{6.420e-02} & \textbf{1.534e-02} & \textbf{2.306e-02} & \textbf{9.320e-03} \\
+      & Legendre KAN     & 9.059e-02 & 1.621e-02 & 3.770e-02 & 1.131e-02 \\
+      & Gaussian RBF-KAN & 9.697e-02 & 1.862e-02 & 4.146e-02 & 1.132e-02 \\
+      & B-spline KAN     & 1.014e-01 & 2.296e-02 & 4.384e-02 & 1.616e-02 \\
+    \midrule
+    \multirow{5}{*}{0.5}
+      & MLP              & 4.103e-01 & 1.333e-01 & 3.188e-01 & 7.870e-02 \\
+      & Chebyshev KAN    & \textbf{3.450e-02} & \textbf{1.390e-02} & \textbf{1.980e-02} & \textbf{6.400e-03} \\
+      & Legendre KAN     & 7.010e-02 & 2.970e-02 & 5.790e-02 & 1.200e-02 \\
+      & Gaussian RBF-KAN & 1.308e-01 & 3.970e-02 & 9.260e-02 & 1.680e-02 \\
+      & B-spline KAN     & 5.540e-02 & 2.720e-02 & 2.650e-02 & 1.580e-02 \\
+    \midrule
+    \multirow{5}{*}{0.1}
+      & MLP              & 4.218e-01 & 8.282e-01 & 9.296e-01 & 4.182e-01 \\
+      & Chebyshev KAN    & \textbf{3.215e-01} & \textbf{1.941e-01} & \textbf{2.932e-01} & \textbf{1.076e-01} \\
+      & Legendre KAN     & 4.430e-01 & 3.164e-01 & 4.603e-01 & 1.455e-01 \\
+      & Gaussian RBF-KAN & 4.365e-01 & 8.944e-01 & 9.555e-01 & 4.894e-01 \\
+      & B-spline KAN     & 4.476e-01 & 2.244e-01 & 3.424e-01 & 1.248e-01 \\
+    \bottomrule
+  \end{tabular}
+
+\end{table*}

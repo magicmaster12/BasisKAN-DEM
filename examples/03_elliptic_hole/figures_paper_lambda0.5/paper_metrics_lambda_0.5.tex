@@ -1,0 +1,23 @@
+\begin{table*}[htbp]
+\centering
+\caption{Full-field and hole-boundary stress accuracy and computational cost for the high-stress-gradient plate with an elliptical hole at $\lambda=0.5$. Relative $L_2$ errors are reported in percent.}
+\label{tab:lambda0p5_main_results}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrrrrrr}
+\toprule
+& & & & \multicolumn{4}{c}{Full-field error (\%)} & \multicolumn{4}{c}{Hole-boundary error (\%)} \\
+\cmidrule(lr){5-8}\cmidrule(lr){9-12}
+Method & Setting & Params. & Time (s) & $e_{xx}^{\Omega}$ & $e_{yy}^{\Omega}$ & $e_{xy}^{\Omega}$ & $e_{\rm vM}^{\Omega}$ & $e_{xx}^{\Gamma_h}$ & $e_{yy}^{\Gamma_h}$ & $e_{xy}^{\Gamma_h}$ & $e_{\rm vM}^{\Gamma_h}$ \\
+\midrule
+MLP & $w=67,d=4$ & 14,005 & \textbf{92.7} & 27.186 & 3.100 & 17.024 & 2.851 & 41.03 & 13.33 & 31.88 & 7.87 \\
+Chebyshev KAN & degree 4, $K=5$ & 14,100 & 575.3 & \textbf{4.995} & \textbf{0.916} & 4.535 & \textbf{0.920} & \textbf{3.45} & \textbf{1.39} & \textbf{1.98} & \textbf{0.64} \\
+Legendre KAN & degree 4, $K=5$ & 14,100 & 577.9 & 8.489 & 1.173 & 6.451 & 1.178 & 7.01 & 2.97 & 5.79 & 1.20 \\
+Gaussian RBF-KAN & $K=5,\gamma=1.5$ & 14,100 & 565.1 & 11.907 & 1.479 & 8.462 & 1.582 & 13.08 & 3.97 & 9.26 & 1.68 \\
+B-spline KAN & $G=5,p=3,K=8$ & 28,200 & 1,472.9 & 5.199 & 1.444 & \textbf{4.319} & 1.371 & 5.54 & 2.72 & 2.65 & 1.58 \\
+\bottomrule
+\end{tabular}%
+}
+\begin{flushleft}
+\footnotesize Full-field errors are evaluated over the material domain $\Omega$, whereas hole-boundary errors are evaluated along $\Gamma_h$. Bold values indicate the lowest error or computational cost in each column.
+\end{flushleft}
+\end{table*}

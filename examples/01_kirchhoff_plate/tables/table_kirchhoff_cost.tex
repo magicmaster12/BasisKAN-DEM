@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Computational cost of the five trial spaces for the simply
+  supported Kirchhoff plate. Bold values denote the lowest value in each
+  column.}
+  \label{tab:kirchhoff_five_models_cost}
+  \small
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{@{}lrrr@{}}
+    \toprule
+    Trial space & Time (s) & Params & Mem. (MB) \\
+    \midrule
+    MLP              & 462.2                 & \textbf{7,317} & \textbf{62.1} \\
+    Chebyshev KAN    & \textbf{177.4}        & 7,344          & 122.9 \\
+    Legendre KAN     & 179.3                 & 7,344          & 111.3 \\
+    RBF-KAN          & 183.0                 & 7,344          & 473.6 \\
+    B-spline KAN     & 322.2                 & 7,344          & 366.5 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

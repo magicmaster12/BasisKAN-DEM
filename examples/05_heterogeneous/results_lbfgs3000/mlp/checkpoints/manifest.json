@@ -1,0 +1,59 @@
+{
+  "format_version": 1,
+  "model": "mlp",
+  "layers": [
+    2,
+    59,
+    59,
+    59,
+    2
+  ],
+  "basis_count": 0,
+  "entries": [
+    {
+      "label": "initial",
+      "stage": "initial",
+      "global_step": 0,
+      "stage_step": 0,
+      "energy": 0.9664092734669191,
+      "elapsed_time_s": 0.20307892799610272,
+      "file": "initial.pt"
+    },
+    {
+      "label": "adam_step001500",
+      "stage": "adam",
+      "global_step": 1500,
+      "stage_step": 1500,
+      "energy": null,
+      "elapsed_time_s": 16.53766812896356,
+      "file": "adam_step001500.pt"
+    },
+    {
+      "label": "adam_end",
+      "stage": "adam",
+      "global_step": 3000,
+      "stage_step": 3000,
+      "energy": 0.5108138636401064,
+      "elapsed_time_s": 32.39745273895096,
+      "file": "adam_end.pt"
+    },
+    {
+      "label": "lbfgs_step001500",
+      "stage": "lbfgs",
+      "global_step": 4500,
+      "stage_step": 1500,
+      "energy": null,
+      "elapsed_time_s": 68.60148181399563,
+      "file": "lbfgs_step001500.pt"
+    },
+    {
+      "label": "lbfgs_end",
+      "stage": "lbfgs",
+      "global_step": 6000,
+      "stage_step": 3000,
+      "energy": 0.5097908267338772,
+      "elapsed_time_s": 105.15981312596705,
+      "file": "lbfgs_end.pt"
+    }
+  ]
+}

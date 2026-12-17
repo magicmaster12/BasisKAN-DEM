@@ -1,0 +1,72 @@
+[
+  {
+    "method": "MLP",
+    "setting": "w=67, d=4",
+    "parameters": 14005,
+    "training_time_s": 137.55165295721963,
+    "full_field_relative_l2_sxx_percent": 18.98255971845215,
+    "hole_relative_l2_sxx_percent": 14.129360239379505,
+    "full_field_relative_l2_syy_percent": 1.8819903859705116,
+    "hole_relative_l2_syy_percent": 4.738062352043196,
+    "full_field_relative_l2_sxy_percent": 12.093983530238413,
+    "hole_relative_l2_sxy_percent": 6.2039804367809195,
+    "full_field_relative_l2_vm_percent": 1.7334727739871403,
+    "hole_relative_l2_vm_percent": 2.0267356337348
+  },
+  {
+    "method": "Chebyshev KAN",
+    "setting": "degree=4, K=5",
+    "parameters": 14100,
+    "training_time_s": 577.2044548559934,
+    "full_field_relative_l2_sxx_percent": 10.285191979500595,
+    "hole_relative_l2_sxx_percent": 6.501926836033488,
+    "full_field_relative_l2_syy_percent": 1.0682937658615697,
+    "hole_relative_l2_syy_percent": 1.5048228209632284,
+    "full_field_relative_l2_sxy_percent": 7.357378437998503,
+    "hole_relative_l2_sxy_percent": 2.328114666607105,
+    "full_field_relative_l2_vm_percent": 1.098409958927526,
+    "hole_relative_l2_vm_percent": 0.7083987712399342
+  },
+  {
+    "method": "Legendre KAN",
+    "setting": "degree=4, K=5",
+    "parameters": 14100,
+    "training_time_s": 254.8355775210075,
+    "full_field_relative_l2_sxx_percent": 12.90338867174761,
+    "hole_relative_l2_sxx_percent": 9.0592019319831,
+    "full_field_relative_l2_syy_percent": 1.1963283474751956,
+    "hole_relative_l2_syy_percent": 1.6211052590655324,
+    "full_field_relative_l2_sxy_percent": 7.5110071928077495,
+    "hole_relative_l2_sxy_percent": 3.7697971495336415,
+    "full_field_relative_l2_vm_percent": 1.2929963600368284,
+    "hole_relative_l2_vm_percent": 1.1310691718083152
+  },
+  {
+    "method": "Gaussian RBF-KAN",
+    "setting": "K=5, gamma=1.5",
+    "parameters": 14100,
+    "training_time_s": 202.7138221981004,
+    "full_field_relative_l2_sxx_percent": 13.280237979428074,
+    "hole_relative_l2_sxx_percent": 9.696607710865026,
+    "full_field_relative_l2_syy_percent": 1.3400850674900697,
+    "hole_relative_l2_syy_percent": 1.8615803604655343,
+    "full_field_relative_l2_sxy_percent": 8.7687741761333,
+    "hole_relative_l2_sxy_percent": 4.146455213289777,
+    "full_field_relative_l2_vm_percent": 1.5008242405766163,
+    "hole_relative_l2_vm_percent": 1.1316629287288973
+  },
+  {
+    "method": "B-spline KAN",
+    "setting": "G=5, p=3, K=8",
+    "parameters": 28200,
+    "training_time_s": 374.9702086430043,
+    "full_field_relative_l2_sxx_percent": 12.735094133798599,
+    "hole_relative_l2_sxx_percent": 10.138045373769412,
+    "full_field_relative_l2_syy_percent": 2.0896663295869837,
+    "hole_relative_l2_syy_percent": 2.2956745691562546,
+    "full_field_relative_l2_sxy_percent": 10.91278944288246,
+    "hole_relative_l2_sxy_percent": 4.384415872579912,
+    "full_field_relative_l2_vm_percent": 2.0494308641672307,
+    "hole_relative_l2_vm_percent": 1.6164855402454072
+  }
+]

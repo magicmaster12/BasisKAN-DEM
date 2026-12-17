@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Performance of the five trial spaces for the simply supported Kirchhoff plate. The errors are relative $L_2$ norms.}
+  \label{tab:kirchhoff_five_models}
+  \begin{tabular}{lrrrrrrr}
+    \toprule
+    Trial space & $e_w$ & $e_{M_{xx}}$ & $e_{M_{yy}}$ & $e_{M_{xy}}$ & Time (s) & Parameters & Memory (MB) \\
+    \midrule
+    MLP & 1.8867e-03 & 1.8218e-02 & 2.3064e-02 & 9.9661e-03 & 27.5 & 7,317 & 462.2 \\
+    Chebyshev KAN & 2.8981e-04 & 1.5274e-02 & 1.7220e-02 & 7.8801e-03 & 177.4 & 7,344 & 1050.8 \\
+    Legendre KAN & 3.4555e-04 & 1.1463e-02 & 1.2013e-02 & 5.7706e-03 & 179.4 & 7,344 & 936.7 \\
+    Gaussian RBF-KAN & 5.3080e-04 & 2.3597e-02 & 2.4573e-02 & 6.8232e-03 & 183.0 & 7,344 & 1745.7 \\
+    B-spline KAN & 4.0170e-04 & 1.2100e-02 & 1.1605e-02 & 8.9811e-03 & 242.9 & 7,344 & 3358.3 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

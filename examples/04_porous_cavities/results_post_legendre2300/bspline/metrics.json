@@ -1,0 +1,30 @@
+{
+  "model": "bspline",
+  "basis_count": 6,
+  "layers": [
+    2,
+    24,
+    24,
+    24,
+    2
+  ],
+  "parameters": 7488,
+  "training_time_s": 1250.6284027129877,
+  "peak_gpu_memory_mb": 2430.47412109375,
+  "seed": 42,
+  "hard_constraints": true,
+  "integrated_area": 0.9122150519627226,
+  "exact_material_area": 0.9121924853321652,
+  "relative_area_error": 2.4738891100503654e-05,
+  "porosity": 0.08780751466783476,
+  "max_bottom_u2_violation": 0.0,
+  "max_top_u2_violation": 0.0,
+  "relative_l2_u1": 0.0017175803032500763,
+  "relative_l2_u2": 0.0003249958013358669,
+  "relative_l2_e11": 0.03387989076347832,
+  "relative_l2_e22": 0.010768375545369793,
+  "relative_l2_e12": 0.04794941403187792,
+  "relative_l2_s11": 0.07299979161863085,
+  "relative_l2_s22": 0.010477591328660218,
+  "relative_l2_s12": 0.04794941403187795
+}

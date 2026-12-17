@@ -1,0 +1,27 @@
+[
+  {
+    "label": "MLP",
+    "folder": "<HOME>/桌面/Basis-KAN/ellipse_plate_multi_kan_dem/results/aspect_0.5/mlp_width67_depth4",
+    "setting": "w=67, d=4"
+  },
+  {
+    "label": "Chebyshev KAN",
+    "folder": "<HOME>/桌面/Basis-KAN/ellipse_plate_multi_kan_dem/results/aspect_0.5/chebyshev_degree4_n80000",
+    "setting": "degree=4, K=5"
+  },
+  {
+    "label": "Legendre KAN",
+    "folder": "<HOME>/桌面/Basis-KAN/ellipse_plate_multi_kan_dem/results/aspect_0.5/legendre_degree4",
+    "setting": "degree=4, K=5"
+  },
+  {
+    "label": "Gaussian RBF-KAN",
+    "folder": "<HOME>/桌面/Basis-KAN/ellipse_plate_multi_kan_dem/results/aspect_0.5/gaussian_rbf_count5",
+    "setting": "K=5, gamma=1.5"
+  },
+  {
+    "label": "B-spline KAN",
+    "folder": "<HOME>/桌面/Basis-KAN/ellipse_plate_multi_kan_dem/results/aspect_0.5/bspline_grid5_order3",
+    "setting": "G=5, p=3, K=8"
+  }
+]

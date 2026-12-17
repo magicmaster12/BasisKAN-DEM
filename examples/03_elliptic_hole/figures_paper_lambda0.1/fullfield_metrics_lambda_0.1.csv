@@ -1,0 +1,6 @@
+method,directory,fullfield_sxx_percent,fullfield_syy_percent,fullfield_sxy_percent,fullfield_vm_percent
+MLP,<HOME>/桌面/Basis-KAN/ellipse_plate_multi_kan_dem/results/aspect_0.1/mlp_width67_depth4,29.082874895589587,11.661518667314006,34.156130859485394,8.866214645695505
+Chebyshev KAN,<HOME>/桌面/Basis-KAN/ellipse_plate_multi_kan_dem/results/aspect_0.1/chebyshev_degree4_n80000,6.473284352013575,3.4947788101784476,4.402300246989128,2.4729601136445383
+Legendre KAN,<HOME>/桌面/Basis-KAN/ellipse_plate_multi_kan_dem/results/aspect_0.1/legendre_degree4,9.089981371566092,3.4167858964403766,5.647134524332468,2.404901029924171
+Gaussian RBF-KAN,<HOME>/桌面/Basis-KAN/ellipse_plate_multi_kan_dem/results/aspect_0.1/gaussian_rbf_count5,39.07690996880193,12.680403967524665,38.849370968229834,9.793475906321445
+B-spline KAN,<HOME>/桌面/Basis-KAN/ellipse_plate_multi_kan_dem/results/aspect_0.1/bspline_grid5_order3,6.687109059829108,3.6161429502358855,4.7949563936354735,2.618049180972865

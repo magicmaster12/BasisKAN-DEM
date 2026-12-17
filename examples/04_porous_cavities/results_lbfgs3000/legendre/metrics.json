@@ -1,0 +1,30 @@
+{
+  "model": "legendre",
+  "basis_count": 6,
+  "layers": [
+    2,
+    24,
+    24,
+    24,
+    2
+  ],
+  "parameters": 7488,
+  "training_time_s": 792.5938511150016,
+  "peak_gpu_memory_mb": 612.76708984375,
+  "seed": 42,
+  "hard_constraints": true,
+  "integrated_area": 0.9122150519627226,
+  "exact_material_area": 0.9121924853321652,
+  "relative_area_error": 2.4738891100503654e-05,
+  "porosity": 0.08780751466783476,
+  "max_bottom_u2_violation": 0.0,
+  "max_top_u2_violation": 0.0,
+  "relative_l2_u1": 0.004742180508181868,
+  "relative_l2_u2": 0.00023045288811845678,
+  "relative_l2_e11": 0.022080297150115825,
+  "relative_l2_e22": 0.010125964978958667,
+  "relative_l2_e12": 0.03650374070288961,
+  "relative_l2_s11": 0.05263177750709717,
+  "relative_l2_s22": 0.010706846130662489,
+  "relative_l2_s12": 0.036503740702889635
+}

@@ -1,0 +1,28 @@
+{
+  "_comment": "Porous square with three elliptic cavities, Sec. 4.1 of Nguyen, Jebahi and Chinesta, CMAME 452 (2026) 118768. The source paper does not tabulate the cavity dimensions; these reproduce its Fig. 18 by displayed proportions. Replace the numbers with the author or FEM geometry and re-run -- nothing else refers to them.",
+  "plate_width": 1.0,
+  "plate_height": 1.0,
+  "ellipses": [
+    {
+      "cx": 0.32,
+      "cy": 0.72,
+      "a": 0.135,
+      "b": 0.06,
+      "angle_deg": 55.0
+    },
+    {
+      "cx": 0.7,
+      "cy": 0.7,
+      "a": 0.105,
+      "b": 0.09,
+      "angle_deg": 90.0
+    },
+    {
+      "cx": 0.5,
+      "cy": 0.32,
+      "a": 0.16,
+      "b": 0.065,
+      "angle_deg": -20.0
+    }
+  ]
+}

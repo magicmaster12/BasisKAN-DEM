@@ -1,0 +1,131 @@
+{
+  "format_version": 1,
+  "model": "chebyshev",
+  "layers": [
+    2,
+    24,
+    24,
+    24,
+    2
+  ],
+  "basis_count": 6,
+  "entries": [
+    {
+      "label": "initial",
+      "stage": "initial",
+      "global_step": 0,
+      "stage_step": 0,
+      "energy": 0.5520287306137087,
+      "elapsed_time_s": 0.18092667503515258,
+      "file": "initial.pt"
+    },
+    {
+      "label": "adam_step000500",
+      "stage": "adam",
+      "global_step": 500,
+      "stage_step": 500,
+      "energy": null,
+      "elapsed_time_s": 43.432616449019406,
+      "file": "adam_step000500.pt"
+    },
+    {
+      "label": "adam_step001000",
+      "stage": "adam",
+      "global_step": 1000,
+      "stage_step": 1000,
+      "energy": null,
+      "elapsed_time_s": 86.41872342501301,
+      "file": "adam_step001000.pt"
+    },
+    {
+      "label": "adam_step001500",
+      "stage": "adam",
+      "global_step": 1500,
+      "stage_step": 1500,
+      "energy": null,
+      "elapsed_time_s": 129.41510428703623,
+      "file": "adam_step001500.pt"
+    },
+    {
+      "label": "adam_step002000",
+      "stage": "adam",
+      "global_step": 2000,
+      "stage_step": 2000,
+      "energy": null,
+      "elapsed_time_s": 172.39833220205037,
+      "file": "adam_step002000.pt"
+    },
+    {
+      "label": "adam_step002500",
+      "stage": "adam",
+      "global_step": 2500,
+      "stage_step": 2500,
+      "energy": null,
+      "elapsed_time_s": 215.38270215404918,
+      "file": "adam_step002500.pt"
+    },
+    {
+      "label": "adam_end",
+      "stage": "adam",
+      "global_step": 3000,
+      "stage_step": 3000,
+      "energy": 0.410704007642864,
+      "elapsed_time_s": 258.3350268200156,
+      "file": "adam_end.pt"
+    },
+    {
+      "label": "lbfgs_step000500",
+      "stage": "lbfgs",
+      "global_step": 3500,
+      "stage_step": 500,
+      "energy": null,
+      "elapsed_time_s": 346.85939513205085,
+      "file": "lbfgs_step000500.pt"
+    },
+    {
+      "label": "lbfgs_step001000",
+      "stage": "lbfgs",
+      "global_step": 4000,
+      "stage_step": 1000,
+      "energy": null,
+      "elapsed_time_s": 435.12649545102613,
+      "file": "lbfgs_step001000.pt"
+    },
+    {
+      "label": "lbfgs_step001500",
+      "stage": "lbfgs",
+      "global_step": 4500,
+      "stage_step": 1500,
+      "energy": null,
+      "elapsed_time_s": 523.4299978850177,
+      "file": "lbfgs_step001500.pt"
+    },
+    {
+      "label": "lbfgs_step002000",
+      "stage": "lbfgs",
+      "global_step": 5000,
+      "stage_step": 2000,
+      "energy": null,
+      "elapsed_time_s": 611.7520687310025,
+      "file": "lbfgs_step002000.pt"
+    },
+    {
+      "label": "lbfgs_step002500",
+      "stage": "lbfgs",
+      "global_step": 5500,
+      "stage_step": 2500,
+      "energy": null,
+      "elapsed_time_s": 700.4444519410026,
+      "file": "lbfgs_step002500.pt"
+    },
+    {
+      "label": "lbfgs_end",
+      "stage": "lbfgs",
+      "global_step": 6000,
+      "stage_step": 3000,
+      "energy": 0.4096980375562706,
+      "elapsed_time_s": 788.809814360051,
+      "file": "lbfgs_end.pt"
+    }
+  ]
+}

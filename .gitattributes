@@ -1,0 +1,11 @@
+# normalise line endings so a Windows checkout does not rewrite every file
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.sh text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.tex text eol=lf
+*.txt text eol=lf
+*.png binary
+*.pdf binary

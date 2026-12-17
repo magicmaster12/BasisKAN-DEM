@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# heavy artifacts (archived separately, see EXCLUDED.log)
+*.npz
+*.pt
+*.ckpt
+*.msh
+*.h5
+
+# runtime output created by re-running the examples at the repository root
+/results/
+/runs/
+/data_cache/
+*.log
+!EXCLUDED.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

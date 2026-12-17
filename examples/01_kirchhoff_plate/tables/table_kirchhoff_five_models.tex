@@ -1,0 +1,20 @@
+\begin{table*}[htbp]
+  \centering
+  \caption{Relative $L_2$ errors of the five trial spaces for the simply
+  supported Kirchhoff plate. Bold values denote the lowest error in each
+  column.}
+  \label{tab:kirchhoff_five_models}
+  \small
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{lrrrr}
+    \toprule
+    Trial space & $e_w$ & $e_{M_{xx}}$ & $e_{M_{yy}}$ & $e_{M_{xy}}$ \\
+    \midrule
+    MLP              & 2.0515e-03          & 1.9339e-02          & 2.4833e-02          & 1.1197e-02 \\
+    Chebyshev KAN    & \textbf{4.2929e-04} & \textbf{1.7241e-02} & 1.8618e-02          & 8.7153e-03 \\
+    Legendre KAN     & 2.2234e-03          & 1.8260e-02          & 1.8057e-02          & 1.0114e-02 \\
+    Gaussian RBF-KAN & 1.0960e-03          & 2.1195e-02          & \textbf{1.7987e-02} & \textbf{8.3746e-03} \\
+    B-spline KAN     & 1.1975e-03          & 2.2496e-02          & 2.2689e-02          & 1.3214e-02 \\
+    \bottomrule
+  \end{tabular}
+\end{table*}

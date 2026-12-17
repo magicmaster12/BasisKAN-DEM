@@ -1,0 +1,38 @@
+{
+  "model": "gaussian_rbf",
+  "layers": [
+    2,
+    24,
+    24,
+    24,
+    2
+  ],
+  "parameters": 7488,
+  "training_time_s": 485.677904334967,
+  "peak_gpu_memory_mb": 150.68310546875,
+  "final_normalized_energy": 0.4707258812088232,
+  "quadrature": {
+    "rule": "Dunavant degree-5, 7 points per triangle",
+    "nodes": 1630,
+    "triangles": 2960,
+    "points": 20720,
+    "integrated_area": 0.9685845781211203,
+    "exact_area": 0.968584073464102,
+    "area_relative_error": 5.210255176719014e-07
+  },
+  "hard_constraints": true,
+  "kan_base_branch": false,
+  "kan_layer_bias": false,
+  "relative_l2_u1": 0.00014327987065732172,
+  "relative_l2_u2": 3.336057425045438e-05,
+  "relative_l2_e11": 0.00163529645932634,
+  "relative_l2_e22": 0.0004795230983282415,
+  "relative_l2_e12": 0.004263222853023496,
+  "relative_l2_s11": 0.006373780390528416,
+  "relative_l2_s22": 0.0004845751067221727,
+  "relative_l2_s12": 0.004263222853023495,
+  "hole_traction_rms": 1.7171049537121235,
+  "hole_relative_l2_s11": 0.014705131725260537,
+  "hole_relative_l2_s22": 0.004310294447716123,
+  "hole_relative_l2_s12": 0.007167901444914831
+}

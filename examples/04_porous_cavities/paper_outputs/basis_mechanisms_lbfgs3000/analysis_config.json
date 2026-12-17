@@ -1,0 +1,16 @@
+{
+  "root": "results_lbfgs3000",
+  "cases": {
+    "chebyshev": "results_lbfgs3000/chebyshev",
+    "legendre": "<HOME>/桌面/Basis-KAN/Porous_Example4_Clean/results_post_legendre2300/legendre",
+    "gaussian_rbf": "results_lbfgs3000/gaussian_rbf",
+    "bspline": "results_lbfgs3000/bspline"
+  },
+  "sample_size": 4096,
+  "quadrature_order": 512,
+  "spectrum_threshold": 1e-10,
+  "derivative_conventions": {
+    "continuous": "derivatives of B_k(z) with respect to z",
+    "empirical": "derivatives of B_k(tanh(x)) with respect to pre-tanh x"
+  }
+}
