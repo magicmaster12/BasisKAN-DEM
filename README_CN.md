@@ -1,4 +1,4 @@
-# BasisKAN-DEM（中文说明）
+﻿# BasisKAN-DEM（中文说明）
 
 用 **Deep Energy Method（DEM）** 求解的基函数参数化 Kolmogorov--Arnold 网络，
 面向弹性结构问题：试空间通过硬约束构造，边界条件由边函数精确承载，网络只需
@@ -14,11 +14,11 @@
 
 | 序号 | 算例 | 目录 |
 |---|---|---|
-| 1 | `Kirchhoff_Plate_Example1` | Kirchhoff plate bending | [examples/01_kirchhoff_plate](examples/01_kirchhoff_plate) |
-| 2 | `Elastic_Plate_Example2_Clean` | Quarter plate with a circular hole | [examples/02_quarter_hole](examples/02_quarter_hole) |
-| 3 | `ellipse_plate_multi_kan_dem3` | Plate with a central elliptical hole | [examples/03_elliptic_hole](examples/03_elliptic_hole) |
-| 4 | `Porous_Example4_Clean` | Porous plate with three elliptic cavities | [examples/04_porous_cavities](examples/04_porous_cavities) |
-| 5 | `Heterogeneous_Example5_Clean` | Heterogeneous plate (extra validation) | [examples/05_heterogeneous](examples/05_heterogeneous) |
+| 1 | `Kirchhoff_Plate_Example1` | Kirchhoff plate bending | [benchmarks/01_kirchhoff_plate](benchmarks/01_kirchhoff_plate) |
+| 2 | `Elastic_Plate_Example2_Clean` | Quarter plate with a circular hole | [benchmarks/02_quarter_hole](benchmarks/02_quarter_hole) |
+| 3 | `ellipse_plate_multi_kan_dem3` | Plate with a central elliptical hole | [benchmarks/03_elliptic_hole](benchmarks/03_elliptic_hole) |
+| 4 | `Porous_Example4_Clean` | Porous plate with three elliptic cavities | [benchmarks/04_porous_cavities](benchmarks/04_porous_cavities) |
+| 5 | `Heterogeneous_Example5_Clean` | Heterogeneous plate (extra validation) | [benchmarks/05_heterogeneous](benchmarks/05_heterogeneous) |
 
 算例 5（非均匀板）作为附加验证收录，论文正文使用算例 1--4。
 
@@ -34,7 +34,7 @@
 
 ```bash
 pip install -r requirements.txt
-cd examples/02_quarter_hole
+cd benchmarks/02_quarter_hole
 python solve_quarter_hole_kan_dem.py --model chebyshev --degree 4
 ```
 

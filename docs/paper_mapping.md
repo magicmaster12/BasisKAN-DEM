@@ -1,12 +1,12 @@
-# Manuscript <-> repository mapping
+﻿# Manuscript <-> repository mapping
 
 | Manuscript | Code | Key outputs |
 |---|---|---|
-| Sec. 3.1 Kirchhoff plate, Table 1-2, Fig. 2-3 | `examples/01_kirchhoff_plate` | `results_kirchhoff/*/metrics.json` |
-| Sec. 3.2 Quarter plate + circular hole, Table 3-4, Fig. 4-7 | `examples/02_quarter_hole` | `results_quarter_hole/*/metrics.json` |
-| Sec. 3.3 Elliptic hole, lambda = 1 / 0.5 / 0.1, Table 5, Fig. 8-14 | `examples/03_elliptic_hole` | `results/aspect_*/<run>/hole_fem_comparison.csv` |
-| Sec. 3.4 Porous plate, Table 6, Fig. 15-17 | `examples/04_porous_cavities` | `results_*/<run>/metrics.json` |
-| (not in the manuscript) Heterogeneous plate | `examples/05_heterogeneous` | `results_lbfgs3000/*/metrics.json` |
+| Sec. 3.1 Kirchhoff plate, Table 1-2, Fig. 2-3 | `benchmarks/01_kirchhoff_plate` | `results_kirchhoff/*/metrics.json` |
+| Sec. 3.2 Quarter plate + circular hole, Table 3-4, Fig. 4-7 | `benchmarks/02_quarter_hole` | `results_quarter_hole/*/metrics.json` |
+| Sec. 3.3 Elliptic hole, lambda = 1 / 0.5 / 0.1, Table 5, Fig. 8-14 | `benchmarks/03_elliptic_hole` | `results/aspect_*/<run>/hole_fem_comparison.csv` |
+| Sec. 3.4 Porous plate, Table 6, Fig. 15-17 | `benchmarks/04_porous_cavities` | `results_*/<run>/metrics.json` |
+| (not in the manuscript) Heterogeneous plate | `benchmarks/05_heterogeneous` | `results_lbfgs3000/*/metrics.json` |
 
 ## Notes for anyone re-running the numbers
 
