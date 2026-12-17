@@ -9,3 +9,8 @@
 *.txt text eol=lf
 *.png binary
 *.pdf binary
+
+# GitHub Linguist treats anything under examples/ as documentation and drops it
+# from the language statistics. This repository IS its examples, so opt back in.
+examples/** -linguist-documentation
+examples/** linguist-vendored=false
